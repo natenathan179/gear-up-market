@@ -904,50 +904,61 @@ export const trainerPosts: BlogPost[] = [
   },
   {
     slug: "used-precor-amt-for-sale",
-    title: "Used Precor AMT for Sale: Price, Inspection and Buying Tips",
-    seoTitle: "Used Precor AMT for Sale | Buying Guide",
+    title: "Used Precor AMT for Sale: Prices, Models and Inspection Guide",
+    seoTitle: "Used Precor AMT for Sale | Prices & Inspection Guide",
     metaDescription:
-      "Find a used Precor AMT for sale. Learn what a used adaptive motion trainer costs, what to inspect, which models to look for and how delivery works.",
+      "Buying a used Precor AMT? What used Adaptive Motion Trainers sell for, how they compare to used ellipticals, what to test before you buy and how to plan delivery and power.",
     excerpt:
-      "A used Precor AMT is one of the best-value cardio buys around. Here's what to check and what to pay.",
+      "The Precor AMT is one of the most versatile cardio machines in commercial gyms, and one of the best used bargains. What it costs, what to test and how to get one home.",
     category: "Used Equipment",
     heroImage: commercialImg,
-    readTime: "7 min read",
+    readTime: "8 min read",
     publishedAt: "2026-11-04",
     body: [
       {
-        heading: "Why Buy a Used Precor AMT?",
+        heading: "What Makes the AMT Different",
         paragraphs: [
-          "Precor AMTs are built for commercial gyms, so they're designed for heavy daily use. That makes a used AMT a strong value: you get the adaptive stride and commercial build quality for a fraction of the new price.",
+          "An elliptical locks you into a fixed stride path. Precor's Adaptive Motion Trainer (AMT) doesn't: the stride length and height change with how you move, so the same machine can feel like walking, jogging, running or stair climbing without touching the console. That flexibility is why AMTs are a fixture in commercial gyms, and why they are worth looking for used.",
+          "Commercial AMTs cost many thousands of dollars new. Because gyms replace them on a schedule, well-kept units regularly reach the used market at a fraction of that price.",
         ],
-        cta: { label: "Shop Used Precor AMTs", to: "/shop-equipment", search: { q: "amt" } },
       },
       {
-        heading: "What Affects Used AMT Pricing",
-        paragraphs: [],
-        list: [
-          "Model and generation, such as AMT 100i, 835 or 885",
-          "Console type and whether it works fully",
-          "Mechanical condition and service history",
-          "Cosmetic wear on covers, pedals and handles",
-          "Freight distance to your location",
+        heading: "What a Used AMT Costs",
+        paragraphs: [
+          "As of December 2026, a used Precor AMT on Gym Equipment Marketplace was listed at $650 in Very Good condition, located in New York. For comparison, used Precor EFX 885 ellipticals were listed at $225, and the median for all used ellipticals and cross-trainers on the site was $399.",
+          "Dealer-refurbished AMTs, serviced and often sold with a short warranty, typically cost considerably more than as-is units from a gym closeout. Price differences mostly come down to the model generation, the console and whether worn parts have been replaced.",
         ],
-        cta: {
-          label: "Read: Precor AMT Models Compared",
-          to: "/blog/$slug",
-          params: { slug: "precor-amt-models-guide" },
+        table: {
+          headers: ["What Affects the Price", "Why It Matters"],
+          rows: [
+            [
+              "Model generation",
+              "Newer Experience Series AMTs (such as the 835 and 885) cost more than older AMT models",
+            ],
+            ["Console", "Touchscreen consoles add cost and more electronics to check"],
+            ["Open Stride", "Models with Open Stride allow a longer, more natural running stride"],
+            ["As-is vs refurbished", "Refurbished units cost more but come serviced"],
+            ["Location", "Freight can add a significant amount for long distances"],
+          ],
         },
+        cta: { label: "See the Used Price Index", to: "/used-gym-equipment-prices" },
       },
       {
-        heading: "Used AMT Inspection Checklist",
-        paragraphs: [],
+        heading: "How to Test a Used AMT",
+        paragraphs: [
+          "Try the machine for at least ten minutes, using the full range of movement it was designed for.",
+        ],
         list: [
-          "Move through short, medium and long strides: the motion should be smooth with no clunks",
-          "Listen for squeaks or grinding from the pedal links and rollers",
-          "Check that resistance changes are noticeable across the full range",
-          "Confirm the console powers on and shows no error codes",
-          "Inspect pedals, handles and covers for cracks or missing parts",
-          "Check the frame for cracked welds or rust",
+          "Walk with a short stride, then lengthen into a jog and a full running stride",
+          "Switch to a high-knee, stair-climbing motion; the machine should follow smoothly",
+          "Listen for clicking, knocking or grinding at the top and bottom of each stride",
+          "Feel for flat spots or catches in the motion, which can point to worn rollers or bearings",
+          "Step through the resistance levels from lowest to highest and confirm each change is noticeable",
+          "Use both the moving arms and the fixed handlebars, and check the arms for play",
+          "Check the console for error codes and test the heart rate grips",
+          "Inspect the pedals for cracks and worn grip surfaces",
+          "Look under the shrouds, if possible, for broken covers, debris or rust",
+          "Ask for the serial number, service history and any recent part replacements",
         ],
         cta: {
           label: "See the Full Inspection Checklist",
@@ -956,26 +967,51 @@ export const trainerPosts: BlogPost[] = [
         },
       },
       {
-        heading: "Delivery and Setup",
+        heading: "AMT vs a Used Elliptical",
         paragraphs: [
-          "AMTs are heavy and ship by freight. Measure doorways and hallways, confirm whether inside delivery is included, check the power requirement for the console, and place the machine on a level floor with a mat underneath.",
+          "If you only want a smooth, low-impact cardio machine, a used commercial elliptical is cheaper and simpler. Choose an AMT if you want one machine that can cover walking, running and climbing, if several people with different heights and strides will share it, or if you want the closest feel to running without a treadmill's impact.",
         ],
+        cta: {
+          label: "Shop Ellipticals and AMTs",
+          to: "/cardio-equipment/$type",
+          params: { type: "ellipticals" },
+        },
+      },
+      {
+        heading: "Delivery, Space and Power",
+        list: [
+          "AMTs are long, heavy machines and ship by freight; measure doorways, hallways and turns",
+          "Check the model's footprint and leave room behind and beside it for safe mounting",
+          "Some AMT consoles are self-powered while others need an outlet; confirm with the model number",
+          "Place it on a level, solid floor with a rubber mat to protect the floor and reduce noise",
+          "Ask about liftgate or inside delivery when you get your freight quote",
+        ],
+        paragraphs: [],
+        cta: { label: "Read Our Shipping Information", to: "/shipping-information" },
       },
     ],
     finalThoughts:
-      "A used Precor AMT gives you one of the most versatile cardio machines available at a much lower price. Test the stride across its full range, check the resistance and console, and plan freight delivery. A well-maintained AMT will serve a gym or home for years.",
+      "A used Precor AMT gives you one of the most versatile commercial cardio machines for a fraction of its new price; one was listed on our marketplace at $650 in December 2026. Test it through short, long and climbing strides, check the resistance and console, confirm its power needs and plan freight delivery. Prices are a snapshot and vary with model, condition and location.",
     faqs: [
       {
-        q: "Is a used Precor AMT worth buying?",
-        a: "Yes. It's commercial-grade, so a well-maintained used unit offers excellent value.",
+        q: "How much is a used Precor AMT worth?",
+        a: "It depends on the model, console and condition. As-is units from gym closeouts can be found for under $1,000; one was listed on our marketplace at $650 in December 2026. Refurbished units with a warranty cost more.",
+      },
+      {
+        q: "What is the difference between an AMT and an elliptical?",
+        a: "An elliptical follows a fixed stride path. An AMT adapts its stride length and height to how you move, so it can be used for walking, running and climbing on the same machine.",
       },
       {
         q: "What should I check on a used AMT?",
-        a: "Smooth motion at every stride length, quiet pedal links, working resistance and a functioning console.",
+        a: "Smooth motion at every stride length and height, no clicking or knocking, working resistance at every level, solid arms and pedals, and a console without error codes. Ask for the service history.",
       },
       {
-        q: "Which used Precor AMT model is best?",
-        a: "Older models offer the best value; the Experience Series 835 and 885 add newer consoles and features.",
+        q: "Does a Precor AMT need to be plugged in?",
+        a: "It depends on the model and console. Some are self-powered and others need an electrical outlet, so check the specific model before you plan placement.",
+      },
+      {
+        q: "Is a used AMT good for home use?",
+        a: "Yes, if you have the floor space and can get it through your doors. It's built for commercial use, so a well-maintained unit has plenty of life left for a home gym.",
       },
     ],
     related: [

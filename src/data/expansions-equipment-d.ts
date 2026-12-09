@@ -10,14 +10,6 @@ export const equipmentExpansionsD: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "used-precor-amt-for-sale": [
-    {
-      heading: "Warranty Options",
-      paragraphs: [
-        "Ask whether the seller offers a parts or labor warranty on refurbished units, since this adds valuable peace of mind on a commercial machine.",
-      ],
-    },
-  ],
   "full-body-dumbbell-workout": [
     {
       heading: "Tracking Your Progress",
@@ -206,14 +198,6 @@ export const equipmentExpansionsD: Record<string, BlogBodySection[]> = {
       heading: "Who Needs a Home Lat Pulldown",
       paragraphs: [
         "A home lat pulldown is ideal for beginners who can't yet do pull-ups, lifters who want measurable back progression and anyone recovering from shoulder issues who needs adjustable loading.",
-      ],
-    },
-  ],
-  "leg-press-machine-for-home": [
-    {
-      heading: "Is a Home Leg Press Worth It?",
-      paragraphs: [
-        "If you have the space and budget, a leg press adds heavy, back-friendly leg training that complements squats. If space is tight, a rack and barbell remain the more versatile choice.",
       ],
     },
   ],

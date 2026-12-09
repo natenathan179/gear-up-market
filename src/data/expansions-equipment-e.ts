@@ -74,14 +74,6 @@ export const equipmentExpansionsE: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "leg-press-machine-for-home": [
-    {
-      heading: "Delivery and Assembly",
-      paragraphs: [
-        "Leg presses are heavy and bulky. Plan a clear delivery route, have two or more people for assembly and place the machine on rubber flooring.",
-      ],
-    },
-  ],
   "best-pull-up-bar": [
     {
       heading: "Final Tip",

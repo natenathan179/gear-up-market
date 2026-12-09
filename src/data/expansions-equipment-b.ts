@@ -92,14 +92,6 @@ export const equipmentExpansionsB: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "used-precor-amt-for-sale": [
-    {
-      heading: "What to Inspect on a Used AMT",
-      paragraphs: [
-        "Test the full range of stride lengths and listen for clicking, squeaks or grinding, which can point to worn bearings or linkages. Check that the resistance changes smoothly, the console works and the handles are secure. Look at the pedals and rails for wear, and ask for maintenance records. A seller who lets you try the machine for a full workout gives you the best chance to spot issues before you buy.",
-      ],
-    },
-  ],
   "bpc-157-vs-tb-500": [
     {
       heading: "Talk to a Professional",
@@ -208,15 +200,6 @@ export const equipmentExpansionsB: Record<string, BlogBodySection[]> = {
       paragraphs: [
         "Plate-loaded home lat pulldown machines are cheaper and have no weight stack limit, which makes them a good fit if you already own Olympic plates. Selectorized machines with a built-in weight stack are quicker to adjust and feel smoother, but they cost more and weigh much more, which affects delivery and placement.",
         "Whichever you choose, check how the cable runs over the pulleys, whether the seat and thigh pads adjust for your height and how much room you need behind and above the machine. Many units are tall, so measure ceiling height carefully before you buy.",
-      ],
-    },
-  ],
-  "leg-press-machine-for-home": [
-    {
-      heading: "Leg Press Variations",
-      paragraphs: [
-        "Use different foot positions to change the emphasis: high and wide for glutes and hamstrings, low and narrow for quads and single-leg presses to fix imbalances. Many home leg presses also let you do calf raises by pressing through the balls of your feet. With a leg press hack squat combo, you can switch between the two movements for more variety.",
-        "Program the leg press after squats or as a main leg exercise if you avoid heavy spinal loading. Sets of 8 to 15 reps work well for muscle growth, and controlled lowering helps you get the most from each rep.",
       ],
     },
   ],

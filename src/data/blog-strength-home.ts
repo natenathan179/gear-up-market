@@ -654,68 +654,142 @@ export const strengthHomePosts: BlogPost[] = [
   },
   {
     slug: "leg-press-machine-for-home",
-    title: "Best Leg Press Machines for Home",
-    seoTitle: "Leg Press Machine for Home | Buying Guide",
+    title: "Leg Press Machines for Home: Types, Space and Used Prices",
+    seoTitle: "Leg Press Machine for Home | Types, Space & Used Prices",
     metaDescription:
-      "How to choose a leg press machine for home: 45-degree leg press, leg press hack squat combos, horizontal presses, footprint, capacity and safety.",
+      "Choosing a leg press for a home gym: 45-degree, seated, vertical and hack squat machines compared, how much space and weight they need, and what used commercial leg presses really cost.",
     excerpt:
-      "A leg press lets you train legs heavy without loading your spine. Here's how to pick the right home leg press machine.",
+      "A leg press lets you train legs heavy without a spotter. Which type fits a home gym, how much room it needs, and what used commercial machines from Precor, Cybex and Hammer Strength sell for.",
     category: "Buying Guides",
     heroImage: strengthImg,
-    readTime: "7 min read",
-    publishedAt: "2026-11-06",
+    readTime: "9 min read",
+    publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Why Add a Leg Press at Home?",
+        heading: "Why Put a Leg Press in a Home Gym",
         paragraphs: [
-          "A leg press lets you push big weight with your quads and glutes while your back stays supported. It's ideal for lifters with back issues, those training without a spotter, and anyone who wants more leg volume beyond squats.",
+          "Squats build strength, but they are hard to push to your limit safely when you train alone. A leg press supports your back and guides the movement, so you can train your quads, glutes and hamstrings heavily without a spotter. It is also easier to learn, kinder to a tired lower back and great for high-rep work after squats.",
         ],
       },
       {
-        heading: "Types of Home Leg Press Machines",
-        paragraphs: [],
+        heading: "The Main Types of Leg Press",
         table: {
-          headers: ["Type", "Footprint", "Notes"],
+          headers: ["Type", "How It Works", "Home Gym Notes"],
           rows: [
-            ["45-degree plate-loaded", "About 7 x 5 ft", "Most popular; heavy capacity"],
-            ["Leg press / hack squat combo", "About 7 x 5 ft", "Two machines in one"],
             [
-              "Horizontal / seated selectorized",
-              "About 6 x 4 ft",
-              "Easier entry, stack limits load",
+              "45-degree plate-loaded",
+              "Sled travels up an angled track",
+              "The classic; long footprint and needs plenty of plates",
             ],
-            ["Vertical leg press", "Small", "Compact but less comfortable"],
+            [
+              "Seated / horizontal selectorized",
+              "Push a footplate against a weight stack",
+              "Quick to adjust, no plates needed; heavy to move",
+            ],
+            [
+              "Vertical leg press",
+              "Push the sled straight up while lying down",
+              "Small footprint and cheap, but less comfortable for many",
+            ],
+            [
+              "Hack squat",
+              "Shoulder pads, standing on an angled platform",
+              "Squat-like movement; pairs well with a leg press",
+            ],
+            [
+              "Leg press / hack squat combo",
+              "One sled converts between both",
+              "Popular for home gyms that want two machines in one",
+            ],
           ],
         },
+        paragraphs: [],
       },
       {
-        heading: "What to Look For",
+        heading: "Space and Plates: Plan Before You Buy",
         list: [
-          "Weight capacity of 1,000 lb or more on plate-loaded units",
-          "Linear bearings for a smooth sled",
-          "Multiple safety stop positions",
-          "A large footplate for stance variety and calf raises",
-          "Adjustable backrest angle",
-          "Plate storage horns built into the frame",
+          "Footprint: a 45-degree leg press is often around 7 to 8 feet long; measure the machine and add room to load plates on both sides",
+          "Height: check the top of the frame and plate horns against low ceilings, beams and garage door tracks",
+          "Plates: plate-loaded machines need a lot of weight; budget several hundred pounds of plates plus storage",
+          "Weight stacks: selectorized machines need no plates, but the stack adds hundreds of pounds to the delivery weight",
+          "Floor: use thick rubber flooring, and check that the floor can take the machine plus the loaded weight",
+          "Access: measure doorways and stairs; many commercial machines can be partly disassembled for delivery",
         ],
         paragraphs: [],
+      },
+      {
+        heading: "Used Commercial Leg Press Prices",
+        paragraphs: [
+          "Used commercial leg presses are one of the best-value strength purchases, because they are built for constant gym use and have few parts that wear. These are real asking prices for used leg press and squat machines on Gym Equipment Marketplace in December 2026, all graded Very Good. The median across all 16 listings was about $1,350.",
+        ],
+        table: {
+          headers: ["Machine", "Type", "Asking Price"],
+          rows: [
+            ["Titan Fitness Vertical Leg Press", "Plate-loaded vertical", "$350"],
+            ["ProMaxima Seated Leg Press", "Seated", "$899"],
+            ["Precor Leg Press", "Selectorized", "$1,175"],
+            ["Matrix Leg Press", "Selectorized", "$1,175"],
+            ["Precor Leg Sled Press", "Sled-style", "$1,200"],
+            ["Cybex Leg Press", "Selectorized", "$1,499"],
+            ["Hoist Roc-It Hack Squat", "Hack squat", "$1,699"],
+            ["Hammer Strength V-Squat", "Plate-loaded squat", "$1,799"],
+            ["Nautilus Xpload Leg Press", "Plate-loaded", "$1,999"],
+            ["Flex Fitness Leg Press", "Plate-loaded", "$2,999"],
+          ],
+        },
         cta: {
           label: "Shop Leg Press Machines",
           to: "/strength-equipment/$type",
           params: { type: "leg-press-machines" },
         },
       },
+      {
+        heading: "New vs Used",
+        paragraphs: [
+          "New home leg press and hack squat combos commonly cost around $1,000 to $2,500, while new commercial plate-loaded and selectorized leg presses often cost several thousand dollars or more. A used commercial machine at the prices above usually gives you a heavier frame, smoother sled and higher weight capacity than a new home model at the same price. The trade-offs are size, weight and freight.",
+        ],
+      },
+      {
+        heading: "What to Check on a Used Leg Press",
+        list: [
+          "Run the sled or carriage through its full range unloaded, then loaded: it should glide without catching",
+          "Inspect the rails or guide rods for gouges and the bearings or rollers for flat spots",
+          "Test the safety stops and the release handles: they must lock and release positively",
+          "On selectorized machines, check the cable for fraying and the weight stack for smooth travel",
+          "Check the back pad and seat adjustments, and the upholstery for tears",
+          "Look for cracked welds around the footplate, sled and frame joints",
+          "Confirm the machine's dimensions and delivery weight before arranging freight",
+        ],
+        paragraphs: [],
+        cta: {
+          label: "Read: How to Inspect Used Equipment",
+          to: "/fitness-equipment-guide/$slug",
+          params: { slug: "how-to-inspect-used-gym-equipment" },
+        },
+      },
     ],
     finalThoughts:
-      "The best leg press machine for home is solid, smooth and safe, with enough capacity to grow. A leg press hack squat combo gives you the most versatility in one footprint. Measure carefully: these are among the largest machines you can put in a home gym.",
+      "The best leg press for a home gym is the one that fits your space and how you train: a 45-degree plate-loaded machine for heavy work, a selectorized seated press for convenience, or a vertical press when space is tight. Used commercial machines offer the most build quality per dollar; on our marketplace in December 2026 they ranged from $350 to $2,999 for most models, with a median of about $1,350. Measure carefully, budget for plates and freight, and inspect the sled and safeties before you buy.",
     faqs: [
       {
         q: "Is a leg press worth it for a home gym?",
-        a: "It is if you have space and want heavy leg training with less spinal load.",
+        a: "Yes, if you train legs seriously and often train alone. It lets you work heavy without a spotter and complements squats. If space is very limited, a vertical leg press or a combo machine is a compact alternative.",
       },
       {
-        q: "How much space does a home leg press need?",
-        a: "Plan on about 7 x 5 feet plus room to load plates.",
+        q: "How much space does a leg press need?",
+        a: "A 45-degree leg press is often around 7 to 8 feet long, plus room to load plates on each side. Selectorized and vertical machines can be more compact. Always check the specific model's dimensions.",
+      },
+      {
+        q: "How much does a used commercial leg press cost?",
+        a: "On our marketplace in December 2026, most used leg press and squat machines were listed between $350 and $2,999, with a median of about $1,350. Large premium plate-loaded machines can cost more.",
+      },
+      {
+        q: "Is a plate-loaded or selectorized leg press better for home?",
+        a: "Plate-loaded machines are usually cheaper and lighter to move but need plenty of plates. Selectorized machines are quicker to adjust and need no plates, but they are heavier to ship and take a fixed amount of space.",
+      },
+      {
+        q: "What should I check on a used leg press?",
+        a: "Smooth sled travel, undamaged rails and bearings, safety stops that lock reliably, intact cables on selectorized models, good upholstery and no cracked welds.",
       },
     ],
     related: [

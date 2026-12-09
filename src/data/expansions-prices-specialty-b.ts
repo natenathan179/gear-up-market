@@ -117,21 +117,6 @@ export const priceSpecialtyExpansionsB: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "best-time-to-buy-fitness-equipment": [
-    {
-      heading: "Seasonal Demand Explained",
-      paragraphs: [
-        "Demand for fitness equipment peaks in January, when New Year resolutions drive sales, and in the run-up to the holidays. Demand drops in late spring and summer when people exercise outdoors, which is when retailers often run clearance sales to make room for new models. Understanding this cycle helps you time purchases for better prices.",
-        "That said, discounts during busy periods can still be excellent, especially on Black Friday.",
-      ],
-    },
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "If you can wait, target Black Friday or late summer clearance. If you're ready to train now, buy used or look for open-box deals.",
-      ],
-    },
-  ],
   "cheap-vs-expensive-treadmill": [
     {
       heading: "How Long Do Budget Treadmills Last?",
@@ -144,21 +129,6 @@ export const priceSpecialtyExpansionsB: Record<string, BlogBodySection[]> = {
       heading: "Middle Ground: Mid-Range Treadmills",
       paragraphs: [
         "Mid-range treadmills offer strong motors, decent belt sizes and solid warranties without premium prices, making them a sensible choice for many households.",
-      ],
-    },
-  ],
-  "cost-to-ship-gym-equipment": [
-    {
-      heading: "How to Get Accurate Shipping Quotes",
-      paragraphs: [
-        "Provide the seller or freight company with exact weights, dimensions, pickup and delivery zip codes and whether the delivery address is residential or commercial. Mention if you need a liftgate, inside delivery or appointment scheduling. Accurate details prevent surprise charges at delivery.",
-        "For large orders, ask several carriers for quotes and compare transit times as well as price.",
-      ],
-    },
-    {
-      heading: "Local Pickup",
-      paragraphs: [
-        "Picking up equipment yourself can save significant money. Bring a suitable vehicle, straps, blankets and helpers.",
       ],
     },
   ],

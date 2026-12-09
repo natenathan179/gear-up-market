@@ -58,14 +58,6 @@ export const equipmentExpansionsC: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "used-precor-amt-for-sale": [
-    {
-      heading: "Delivery Tips",
-      paragraphs: [
-        "AMTs are large and heavy, so confirm doorway sizes and choose a delivery service that can place the machine where you need it. White-glove setup reduces the risk of damage during moving and assembly.",
-      ],
-    },
-  ],
   "bpc-157-vs-tb-500": [
     {
       heading: "Quality Concerns",
@@ -431,14 +423,6 @@ export const equipmentExpansionsC: Record<string, BlogBodySection[]> = {
       heading: "Lat Pulldown Form Tips",
       paragraphs: [
         "Sit tall with thighs locked under the pads, pull your shoulders down first and drive your elbows toward your hips. Bring the bar to your upper chest, pause briefly and return under control to a full stretch. Avoid leaning far back or using momentum, which shifts work away from the lats.",
-      ],
-    },
-  ],
-  "leg-press-machine-for-home": [
-    {
-      heading: "Leg Press Price Ranges",
-      paragraphs: [
-        "Home leg presses range from compact vertical models to heavy plate-loaded 45-degree machines and combos. Used commercial leg presses can offer great value if you have space and arrange proper delivery.",
       ],
     },
   ],

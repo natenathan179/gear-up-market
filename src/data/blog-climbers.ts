@@ -511,41 +511,59 @@ export const climberPosts: BlogPost[] = [
   },
   {
     slug: "used-life-fitness-powermill-for-sale",
-    title: "Used Life Fitness PowerMill for Sale: Price, Inspection and Buying Tips",
-    seoTitle: "Used Life Fitness PowerMill for Sale | Buying Guide",
+    title: "Used Life Fitness PowerMill for Sale: Price, Space and Inspection Guide",
+    seoTitle: "Used Life Fitness PowerMill for Sale | Price & Buying Guide",
     metaDescription:
-      "Looking for a used Life Fitness PowerMill for sale? Learn what a used PowerMill costs, what to inspect, delivery and power needs, and how to buy safely.",
+      "Buying a used Life Fitness PowerMill? What used step mills sell for, the ceiling height and power you need, a step-by-step inspection checklist and how it compares to other climbers.",
     excerpt:
-      "A used PowerMill can save thousands over new. Here's what to check, what it costs and how to get one delivered to your gym or home.",
+      "A used PowerMill delivers gym-grade stair climbing for a fraction of the new price, if you have the ceiling height and power for it. Prices, space planning and what to test.",
     category: "Used Equipment",
     heroImage: commercialImg,
     readTime: "8 min read",
     publishedAt: "2026-11-04",
     body: [
       {
-        heading: "Why Buy a Used PowerMill?",
+        heading: "Why the PowerMill Holds Its Value",
         paragraphs: [
-          "The Life Fitness PowerMill is built for commercial gyms, which means a heavy frame and parts designed for long daily use. That durability makes it an excellent used purchase: a well-maintained used PowerMill delivers the same revolving-staircase workout as a new one at a much lower price.",
+          "The Life Fitness PowerMill is a revolving-staircase climber: the steps rotate continuously, like a short escalator, so you climb at the pace you set. It is one of the most demanding cardio machines in any gym and one of the most requested, which is why gyms keep them running for years and why used units sell steadily.",
+          "Step mills cost many thousands of dollars new. Buying used is the most practical way for a small gym, studio or home gym to own one.",
         ],
       },
       {
-        heading: "How Much Does a Used PowerMill Cost?",
+        heading: "What a Used PowerMill Costs",
         paragraphs: [
-          "Price depends on model year, console, condition and whether the unit is serviced or refurbished. Used commercial step mills typically cost a fraction of new pricing. Listings on our marketplace show the actual unit, condition and location, so you can compare and request a freight quote before you commit.",
+          "As of December 2026, a used Life Fitness PowerMill was listed on Gym Equipment Marketplace at $2,999 in Very Good condition, located in New York. Climbers hold their value better than most used cardio: the only other climber listed at the time, a Jacobs Ladder, was priced at $2,500.",
+          "Expect higher prices for newer consoles and recently serviced units, and lower prices for older models sold as-is. Freight is a meaningful extra for a machine this size, so compare price plus delivery.",
         ],
-        cta: { label: "Shop Used PowerMills", to: "/shop-equipment", search: { q: "power mill" } },
+        cta: { label: "See the Used Price Index", to: "/used-gym-equipment-prices" },
+      },
+      {
+        heading: "Check Your Space First",
+        paragraphs: [
+          "Ceiling height is the number one reason a step mill doesn't work at home. The tallest user stands on the top step, well above the floor, and needs clear headroom while climbing. Find the minimum ceiling height in the owner's manual for the exact model, or measure the height of the top step and add the tallest user's height plus several inches of clearance.",
+        ],
+        list: [
+          "Measure ceiling height, including beams, lights and garage door tracks",
+          "Measure every doorway, hallway and turn on the delivery path",
+          "Allow clear space behind the machine for safety",
+          "Confirm the floor is level and solid enough for a heavy machine",
+          "Check the electrical requirements; commercial step mills generally need their own outlet and many call for a dedicated circuit",
+        ],
       },
       {
         heading: "Used PowerMill Inspection Checklist",
-        paragraphs: ["Check these points in person, or ask the seller for photos and video."],
+        paragraphs: [
+          "Test it in person if you can, or ask the seller for a video of it running at several speeds.",
+        ],
         list: [
-          "Steps turn smoothly at every speed with no grinding, slipping or jerking",
-          "Step treads are secure and not cracked or excessively worn",
-          "Emergency stop and safety features work every time",
-          "Console powers on, responds to every button and shows no error codes",
-          "Handrails are tight with no cracked welds",
-          "Motor runs quietly without burning smells or overheating",
-          "Serial number is present for parts and service lookups",
+          "Run the steps at slow, medium and fast speeds: rotation should be smooth, with no jerking or slipping",
+          "Listen for grinding, squealing or knocking from the drive",
+          "Check every step tread for cracks, loose fixings and worn grip surfaces",
+          "Test the emergency stop and any safety sensors several times",
+          "Check the console buttons, display and heart rate grips, and look for error codes",
+          "Shake the handrails: they should be tight with no cracked welds",
+          "Look for oil, metal dust or debris under the machine",
+          "Note the serial number and ask for service records and recent part replacements",
         ],
         cta: {
           label: "See the Full Inspection Checklist",
@@ -554,41 +572,56 @@ export const climberPosts: BlogPost[] = [
         },
       },
       {
-        heading: "Delivery, Power and Placement",
+        heading: "PowerMill vs Other Climbers",
+        table: {
+          headers: ["Machine", "Motion", "Best For"],
+          rows: [
+            [
+              "Step mill (e.g. PowerMill)",
+              "Rotating staircase",
+              "Realistic stair climbing; very popular in gyms",
+            ],
+            ["Stepper", "Independent pedals", "Smaller footprint; lower-impact stepping"],
+            [
+              "Jacobs Ladder",
+              "Self-paced inclined ladder, hands and feet",
+              "Full-body conditioning",
+            ],
+            ["Precor AMT", "Adaptive stride", "Walking, running and climbing on one machine"],
+          ],
+        },
         paragraphs: [
-          "A PowerMill is large and heavy, so it ships by freight. Measure doorways, hallways and stairs, and confirm whether delivery includes moving it inside. Plan for a dedicated electrical outlet and enough ceiling height for the tallest user on the top step. A rubber mat underneath protects your floor and reduces noise.",
-        ],
-      },
-      {
-        heading: "Used vs. Refurbished PowerMill",
-        paragraphs: [
-          "A used PowerMill is sold as-is after a basic check; a refurbished unit has had worn parts replaced and is often cleaned and tested more thoroughly. Refurbished costs more but can reduce surprises. Either way, ask what was inspected and whether any warranty is included.",
+          "If ceiling height rules out a step mill, an AMT or a stepper gives you a climbing motion with less vertical space.",
         ],
         cta: {
-          label: "Read: Refurbished Fitness Equipment Guide",
-          to: "/blog/$slug",
-          params: { slug: "refurbished-fitness-equipment-guide" },
+          label: "Shop Stair Climbers",
+          to: "/cardio-equipment/$type",
+          params: { type: "stair-climbers" },
         },
       },
     ],
     finalThoughts:
-      "A used Life Fitness PowerMill is one of the best-value commercial cardio purchases you can make. Inspect the steps, motor, console and safety stop, plan delivery and power carefully, and buy from a seller who shows the actual unit. Done right, you get a premium stair climber for a fraction of the new price.",
+      "A used Life Fitness PowerMill is a strong buy for gyms and serious home trainers: one was listed on our marketplace at $2,999 in December 2026, far below new pricing. Measure ceiling height and doorways first, confirm the electrical requirements, and test the steps, emergency stop and console before you buy. Prices are a snapshot and vary with model, condition and location.",
     faqs: [
       {
-        q: "Is a used PowerMill worth it?",
-        a: "Yes. It's built for commercial use, so a well-maintained used unit has plenty of life left at a much lower price than new.",
+        q: "How much does a used PowerMill cost?",
+        a: "It depends on the model, console and condition. One was listed on our marketplace at $2,999 in December 2026; refurbished units with warranties usually cost more, and older as-is units less.",
       },
       {
-        q: "What should I check on a used PowerMill?",
-        a: "Smooth step rotation, a working emergency stop, a responsive console with no error codes, tight handrails and a quiet motor.",
+        q: "How much ceiling height do I need for a PowerMill?",
+        a: "Check the owner's manual for the exact model's minimum. As a rule of thumb, add the height of the top step to the tallest user's height, then leave several inches of clearance above their head.",
       },
       {
-        q: "How is a used PowerMill delivered?",
-        a: "By freight, because of its size and weight. Confirm doorway sizes and whether inside delivery is included.",
+        q: "Does a PowerMill need a dedicated circuit?",
+        a: "Commercial step mills need their own outlet, and many models call for a dedicated circuit. Confirm the requirement for the specific model with the seller or the manual before delivery.",
       },
       {
-        q: "Can I use a commercial PowerMill at home?",
-        a: "Yes, as long as you have the space, ceiling height and a suitable electrical outlet.",
+        q: "What should I check on a used step mill?",
+        a: "Smooth step rotation at all speeds, secure and uncracked treads, a working emergency stop, a responsive console with no error codes and tight handrails. Ask for service records.",
+      },
+      {
+        q: "Can I put a PowerMill in a home gym?",
+        a: "Yes, if your ceiling is high enough, the machine fits through your doors and you have a suitable electrical supply. Basements and garages with low ceilings are the most common problem.",
       },
     ],
     related: [

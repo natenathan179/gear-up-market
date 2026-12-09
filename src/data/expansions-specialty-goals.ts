@@ -26,33 +26,11 @@ export const specialtyGoalExpansions: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "best-time-to-buy-fitness-equipment": [
-    {
-      heading: "Final Tip",
-      paragraphs: [
-        "Set price alerts for the specific models you want, and be ready to buy when the price drops to your target. Deals on popular items often sell out quickly.",
-      ],
-    },
-  ],
   "cheap-vs-expensive-treadmill": [
     {
       heading: "Questions to Ask Before Buying",
       paragraphs: [
         "Who will use it, how often and at what speeds? How much space do you have? Do you need incline? What's the warranty on the motor and frame? Answering these questions makes the choice between budget and premium much clearer.",
-      ],
-    },
-  ],
-  "cost-to-ship-gym-equipment": [
-    {
-      heading: "International Shipping",
-      paragraphs: [
-        "Shipping gym equipment internationally adds customs duties, taxes, broker fees and longer transit times. Ocean freight is cheaper than air for heavy items but slower. Work with an experienced freight forwarder and confirm import rules before ordering.",
-      ],
-    },
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "Get at least two shipping quotes for heavy items, ask about delivery service levels and inspect items carefully on arrival.",
       ],
     },
   ],

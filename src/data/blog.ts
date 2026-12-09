@@ -7441,13 +7441,18 @@ export const blogPostBySlug = (slug: string) => blogPosts.find((p) => p.slug ===
  * its slug to REINDEXED_POSTS to let Google index it again.
  */
 const BULK_BATCH_START = "2026-11-04";
-// Rewritten 2026-12-09 with original, equipment-focused content and real listing data.
+// Rewritten 2026-12-09/10 with original, equipment-focused content and real listing data.
 const REINDEXED_POSTS = new Set<string>([
   "used-treadmill",
   "how-much-does-a-treadmill-cost",
   "power-rack-price",
   "commercial-gym-equipment-prices",
   "life-fitness-vs-precor",
+  "cost-to-ship-gym-equipment",
+  "best-time-to-buy-fitness-equipment",
+  "used-precor-amt-for-sale",
+  "used-life-fitness-powermill-for-sale",
+  "leg-press-machine-for-home",
 ]);
 
 export const isPostIndexable = (p: Pick<BlogPost, "slug" | "publishedAt">) =>

@@ -10,23 +10,6 @@ export const specialtyGoalExpansionsB: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "best-time-to-buy-fitness-equipment": [
-    {
-      heading: "Buying Used Year-Round",
-      paragraphs: [
-        "Gyms upgrade and close throughout the year, so used commercial equipment appears in every season. Checking listings regularly can uncover excellent deals that beat seasonal sales on new equipment.",
-      ],
-    },
-  ],
-  "cost-to-ship-gym-equipment": [
-    {
-      heading: "Reducing Damage Risk",
-      paragraphs: [
-        "Ask for items to be palletized, shrink-wrapped and labeled clearly. Fragile parts like consoles should be padded or removed. Inspect everything before signing for delivery and note any damage on the receipt. Freight claims are much easier when damage is documented immediately with photos.",
-        "Choose carriers with good reviews for handling heavy, fragile freight.",
-      ],
-    },
-  ],
   "best-plyo-box": [
     {
       heading: "Our Recommendation",

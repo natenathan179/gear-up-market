@@ -134,14 +134,6 @@ export const equipmentExpansionsA: Record<string, BlogBodySection[]> = {
     },
   ],
   // ── Climbers ──────────────────────────────────────────────────────────
-  "used-life-fitness-powermill-for-sale": [
-    {
-      heading: "Delivery and Setup",
-      paragraphs: [
-        "PowerMills are heavy and tall, so plan delivery carefully and confirm ceiling height, power requirements and doorway clearances before purchase.",
-      ],
-    },
-  ],
   "jacobs-ladder-workouts": [
     {
       heading: "How to Progress Your Workouts",
@@ -223,14 +215,6 @@ export const equipmentExpansionsA: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "used-precor-amt-for-sale": [
-    {
-      heading: "Refurbished vs As-Is",
-      paragraphs: [
-        "Refurbished AMTs are typically inspected, cleaned and serviced, with worn parts replaced and some form of warranty. As-is machines cost less but carry more risk. If you're buying as-is, budget for possible repairs and choose a seller that lets you inspect the unit first. For gyms buying several units, refurbished machines usually provide better reliability.",
-      ],
-    },
-  ],
   "precor-amt-vs-elliptical": [
     {
       heading: "Which Machine Fits Your Goals",
@@ -301,14 +285,6 @@ export const equipmentExpansionsA: Record<string, BlogBodySection[]> = {
       heading: "Pull-Up Bar Exercises Beyond Pull-Ups",
       paragraphs: [
         "A pull-up bar is more versatile than it looks. Use it for chin-ups, dead hangs for grip and shoulder health, hanging knee raises and leg raises for core, and band-assisted pull-ups as you build strength. With a suspension trainer or rings attached, it also supports rows, push-ups and many bodyweight exercises.",
-      ],
-    },
-  ],
-  "leg-press-machine-for-home": [
-    {
-      heading: "Leg Press Safety at Home",
-      paragraphs: [
-        "Always set the safety stops before loading heavy weight, keep your lower back pressed into the pad and avoid locking your knees at the top. Load plates evenly on both sides, and unload the sled before stepping away. Training alone makes these habits especially important.",
       ],
     },
   ],

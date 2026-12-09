@@ -709,57 +709,100 @@ export const pricePosts: BlogPost[] = [
   },
   {
     slug: "best-time-to-buy-fitness-equipment",
-    title: "Best Time of Year to Buy Fitness Equipment",
-    seoTitle: "Best Time to Buy Fitness Equipment | Sales Calendar",
+    title: "Best Time to Buy Fitness Equipment, New and Used",
+    seoTitle: "Best Time to Buy Fitness Equipment | New & Used Calendar",
     metaDescription:
-      "The best time to buy fitness equipment: a month-by-month gym equipment sales calendar, when treadmills go on sale and tips to get the best price.",
-    excerpt: "Timing can save you hundreds. Here's when fitness equipment typically goes on sale.",
+      "When to buy fitness equipment for the best price: the retail sales calendar for new equipment, how the used commercial market works, and when to buy or sell gym equipment.",
+    excerpt:
+      "Retail sales follow a predictable calendar, but used commercial equipment follows gym renovation cycles. When to buy new, when to buy used, and when to sell.",
     category: "Buying Guides",
     heroImage: homeImg,
-    readTime: "6 min read",
+    readTime: "8 min read",
     publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Fitness Equipment Sales Calendar",
-        paragraphs: [],
+        heading: "Two Markets, Two Calendars",
+        paragraphs: [
+          "Timing a fitness equipment purchase depends on whether you are buying new from a retailer or used from a gym, dealer or private seller. New equipment follows the retail sales calendar. Used commercial equipment follows a different rhythm, driven by when gyms renovate, rebrand, close or upgrade, and by when home buyers are most eager to start training.",
+        ],
+      },
+      {
+        heading: "New Equipment: The Retail Sales Calendar",
         table: {
-          headers: ["Time of Year", "What Goes on Sale"],
+          headers: ["Time of Year", "What Typically Happens"],
           rows: [
-            ["January", "New Year fitness promotions, especially cardio"],
-            ["Late spring and summer", "Clearance as demand drops; new models arrive"],
-            ["Memorial Day / July 4 / Labor Day", "Holiday sales on treadmills and bikes"],
-            ["Prime Day (summer) and fall events", "Online deals on accessories and home gear"],
-            ["Black Friday and Cyber Monday", "Biggest discounts of the year for many brands"],
+            ["January", "Peak demand; New Year promotions, but popular cardio can sell out"],
+            ["February - March", "Demand cools; leftover winter stock may be discounted"],
+            [
+              "Late spring - summer",
+              "Slowest season for home fitness; clearance on outgoing models",
+            ],
+            [
+              "Holiday weekends (Memorial Day, July 4, Labor Day)",
+              "Common sale events on treadmills, bikes and home gyms",
+            ],
+            [
+              "Black Friday and Cyber Monday",
+              "Often the deepest discounts of the year for many brands",
+            ],
+            ["December", "Holiday deals, but stock and delivery dates tighten before year end"],
           ],
         },
-      },
-      {
-        heading: "When Treadmills Go on Sale",
         paragraphs: [
-          "Treadmills are often discounted during Black Friday, January and summer clearance, when retailers make room for new models. Late summer can be a quiet sweet spot with less demand.",
+          "Sale prices are only part of the picture: shipping promotions, bundled accessories and financing offers also come and go with these events, so compare the full delivered price.",
         ],
       },
       {
-        heading: "Tips for the Best Price",
+        heading: "Used Equipment: Follow the Supply",
+        paragraphs: [
+          "Used commercial equipment reaches the market when facilities replace it: gym renovations and upgrades, franchise rebrands, closures, and hotels or apartment complexes refreshing their fitness rooms. Those events happen year-round, so good used machines appear in every month, not just during sales.",
+          "Demand is more seasonal than supply. Interest in home and garage gym equipment tends to peak in January and again in the fall, and fade in the summer. When demand is lower, sellers have fewer competing buyers, so late spring and summer are often a good time to negotiate on used equipment.",
+        ],
+        cta: { label: "Shop Used Equipment", to: "/used-gym-equipment" },
+      },
+      {
+        heading: "When to Buy, Category by Category",
         list: [
-          "Track prices for a few weeks before sales",
-          "Compare total cost including shipping and assembly",
-          "Check used and refurbished options year-round",
-          "Ask about floor models and open-box units",
+          "Treadmills and home cardio (new): Black Friday, holiday weekends and summer clearance",
+          "Commercial cardio (used): any time, and buy as soon as you find a good unit, because the best-priced ones sell quickly",
+          "Strength machines (used): year-round; negotiate harder in the summer when demand is lower",
+          "Free weights and plates: prices are driven by steel and shipping costs more than by season; watch for used sets locally",
+          "Outfitting a facility: plan three to six months ahead so you can wait for the right used pieces and still meet your opening date",
         ],
         paragraphs: [],
-        cta: { label: "Shop Equipment Deals", to: "/shop-equipment" },
+      },
+      {
+        heading: "When to Sell Your Equipment",
+        paragraphs: [
+          "If you are selling, the calendar works in reverse. List home and garage gym equipment from late December through February, when buyers are most motivated, and expect slower responses in the summer. Commercial facilities selling a whole floor should allow time for buyers to arrange freight.",
+        ],
+        cta: { label: "Sell Your Equipment", to: "/sell-your-equipment" },
+      },
+      {
+        heading: "How to Know a Used Price Is Good",
+        paragraphs: [
+          "The best time to buy is when the price is right, whatever the month. Compare a listing against the median asking price for that equipment type, check the machine's condition and add freight before you decide. Our live Used Gym Equipment Price Index shows the current median and range for every type we carry.",
+        ],
+        cta: { label: "See the Used Price Index", to: "/used-gym-equipment-prices" },
       },
     ],
-    finalThoughts: `The best time to buy fitness equipment is usually Black Friday, January and summer clearance. Track prices, compare total cost and remember that used equipment can be a bargain any month. ${priceNote}`,
+    finalThoughts: `For new fitness equipment, Black Friday, holiday weekends and summer clearance usually bring the best prices, while January brings the most demand. Used commercial equipment comes onto the market all year as gyms renovate and upgrade, and summer's lower demand is often the best time to negotiate. Whatever the season, compare against current asking prices and include freight. ${priceNote}`,
     faqs: [
       {
-        q: "Is January a good time to buy a treadmill?",
-        a: "Yes, there are many promotions, though demand is high.",
+        q: "What month is best to buy fitness equipment?",
+        a: "For new equipment, November (Black Friday and Cyber Monday) is often the best, with holiday weekends and summer clearance close behind. For used equipment, late spring and summer, when demand is lower, are often the best time to negotiate.",
       },
       {
-        q: "When is the worst time to buy gym equipment?",
-        a: "Often right before New Year when demand peaks and promotions may be limited.",
+        q: "Is January a bad time to buy a treadmill?",
+        a: "January has plenty of promotions, but it is also peak demand, so popular models can sell out and sellers of used equipment have less reason to negotiate.",
+      },
+      {
+        q: "When do gyms sell their used equipment?",
+        a: "Whenever they renovate, upgrade, rebrand or close. That happens throughout the year, so good used commercial machines are listed in every season.",
+      },
+      {
+        q: "When is the best time to sell used gym equipment?",
+        a: "Late December through February, when the most buyers are looking to start training. Summer is usually the slowest season for selling home gym equipment.",
       },
     ],
     related: [
@@ -859,64 +902,140 @@ export const pricePosts: BlogPost[] = [
   },
   {
     slug: "cost-to-ship-gym-equipment",
-    title: "How Much Does It Cost to Ship Gym Equipment?",
-    seoTitle: "Cost to Ship Gym Equipment | Freight Shipping Guide",
+    title: "How Much Does It Cost to Ship Gym Equipment? Freight Explained",
+    seoTitle: "Cost to Ship Gym Equipment | Freight, Liftgate & Delivery",
     metaDescription:
-      "How much does it cost to ship gym equipment? Freight shipping costs for fitness equipment, what affects the price and tips to save on shipping.",
+      "What it costs to ship gym equipment: how freight is quoted, typical weights of commercial machines, curbside vs liftgate vs inside delivery, local pickup, and how to avoid damage claims.",
     excerpt:
-      "Shipping heavy equipment isn't like shipping a parcel. Here's what freight costs and how to save.",
+      "Gym equipment ships as freight, not parcels, so there's no flat rate. How freight quotes are worked out, what each delivery service costs and how to keep shipping from eating your savings.",
     category: "Buying Guides",
     heroImage: commercialImg,
-    readTime: "6 min read",
+    readTime: "9 min read",
     publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Typical Shipping Costs",
+        heading: "Why There's No Flat Shipping Rate",
+        paragraphs: [
+          "Most commercial gym equipment is far too heavy and bulky for parcel carriers, so it moves as LTL (less-than-truckload) freight: the machine is strapped to a pallet or crated and shares a truck with other shipments. Freight is priced per shipment, so the cost of shipping a leg press from Texas to Ohio has almost nothing in common with shipping a dumbbell rack across town.",
+          "On Gym Equipment Marketplace, every listing's freight is quoted individually, based on that item's real weight, dimensions and crating and the distance from the seller to your address. Use Enquire Now on a listing to get a firm quote before you buy.",
+        ],
+      },
+      {
+        heading: "What Drives the Freight Cost",
+        list: [
+          "Weight: the biggest single factor. Commercial machines with weight stacks are much heavier than they look",
+          "Size and density: long, bulky machines such as treadmills and leg presses take up more truck space",
+          "Distance: cross-country freight costs more than a regional shipment",
+          "Crating and palletizing: needed to protect the machine, and often charged separately",
+          "Delivery location: residential addresses usually cost more than businesses with a loading dock",
+          "Accessorial services: liftgate, inside delivery, stairs and scheduled appointments all add to the bill",
+        ],
         paragraphs: [],
+      },
+      {
+        heading: "Approximate Weights of Common Equipment",
+        paragraphs: [
+          "Weight is the number freight carriers care about most, and it's the one buyers most often underestimate. These are rough shipping weights for commercial equipment; always confirm the exact model's weight with the seller.",
+        ],
         table: {
-          headers: ["Item", "Typical Shipping Cost"],
+          headers: ["Equipment", "Approximate Weight"],
           rows: [
-            ["Small accessories, bands", "Parcel rates, often free"],
-            ["Dumbbell or plate sets (per 100 lb)", "$50 - $150+"],
-            ["Bench or rack (LTL freight)", "$100 - $400"],
-            ["Home treadmill or elliptical", "$100 - $400 curbside"],
-            ["Commercial cardio machine", "$300 - $1,000+"],
-            ["White-glove delivery and setup", "Add $150 - $500+ per item"],
+            ["Commercial treadmill", "350 - 500 lb"],
+            ["Commercial elliptical or AMT", "300 - 450 lb"],
+            ["Stair climber or step mill", "400 - 700 lb"],
+            ["Selectorized strength machine (with weight stack)", "400 - 900 lb"],
+            ["Plate-loaded leg press or hack squat", "400 - 1,000 lb"],
+            ["Power rack", "150 - 500 lb"],
+            ["Commercial bench", "60 - 150 lb"],
+            ["Dumbbell rack (empty)", "100 - 250 lb"],
           ],
         },
       },
       {
-        heading: "What Affects Freight Cost",
-        list: [
-          "Weight and dimensions",
-          "Distance and remote locations",
-          "Liftgate, residential and inside delivery fees",
-          "Fuel surcharges",
-          "Crating requirements for used machines",
+        heading: "Delivery Services and What They Cost",
+        paragraphs: [
+          "The base freight rate only covers getting the machine to your curb. Everything after that is an extra service that needs to be booked with your quote, not arranged with the driver on delivery day.",
         ],
-        paragraphs: [],
+        table: {
+          headers: ["Service", "What It Means", "Typical Added Cost"],
+          rows: [
+            [
+              "Curbside (standard)",
+              "Pallet or crate dropped at the curb or driveway",
+              "Included in the freight rate",
+            ],
+            [
+              "Liftgate",
+              "Truck lowers the shipment to the ground; needed without a loading dock",
+              "Roughly $50 - $150",
+            ],
+            [
+              "Inside delivery",
+              "Carried into the garage or first room past the door",
+              "Roughly $100 - $300+",
+            ],
+            [
+              "Stairs or elevator",
+              "Carried up or down floors",
+              "Quoted per job; can be significant",
+            ],
+            [
+              "White glove",
+              "Inside placement, assembly and packaging removal",
+              "Often several hundred dollars or more",
+            ],
+          ],
+        },
       },
       {
-        heading: "Tips to Save",
+        heading: "Ways to Cut Shipping Costs",
         list: [
-          "Bundle items into one shipment",
-          "Choose curbside delivery and gather helpers",
-          "Pick up locally where possible",
-          "Compare freight quotes",
+          "Buy closer to home: our listings are located in New York, Texas, California and Florida, so filter for the region nearest you",
+          "Ask about local delivery: many dealers deliver within a few hundred miles for less than long-haul freight",
+          "Pick it up yourself: bring a trailer or truck, ratchet straps, an appliance dolly and at least one helper for anything over 200 lb",
+          "Ship to a business address with a loading dock if you have access to one",
+          "Combine items from the same seller into one shipment",
+          "Book only the delivery services you really need, but don't skip a liftgate if you have no dock or forklift",
         ],
-        paragraphs: [],
-        cta: { label: "Shop Equipment", to: "/shop-equipment" },
+        paragraphs: [
+          "Freight is a real part of the price of a used machine. Compare listings on price plus freight, not price alone: a slightly more expensive machine nearby can cost less overall.",
+        ],
+        cta: { label: "Read Our Shipping Information", to: "/shipping-information" },
+      },
+      {
+        heading: "When the Truck Arrives",
+        list: [
+          "Inspect the crate or pallet before signing anything",
+          "Note any visible damage on the delivery receipt, in writing, before the driver leaves",
+          "Photograph the damage and the packaging straight away",
+          "Report problems to the seller promptly; freight claims are much harder after a clean signature",
+        ],
+        paragraphs: [
+          "Used and refurbished equipment usually ships within one to two weeks of a confirmed order, and freight carriers share a PRO or bill of lading number rather than parcel-style tracking. Ask the seller for an estimated ship date in writing before you pay.",
+        ],
       },
     ],
-    finalThoughts: `Shipping gym equipment can cost from free for small items to over $1,000 for commercial machines. Weight, distance and delivery service level drive the price. Bundle orders, compare quotes and pick up locally when possible. ${priceNote}`,
+    finalThoughts: `Shipping gym equipment is priced as freight, so the cost depends on weight, size, distance and the delivery services you book. Get a written freight quote with every listing, add liftgate or inside delivery if you need them, and compare machines on price plus shipping. Buying from a seller near you, using local delivery or picking up yourself are the easiest ways to save. ${priceNote}`,
     faqs: [
       {
-        q: "Why is shipping gym equipment so expensive?",
-        a: "Heavy items usually ship by freight, which costs more than parcel shipping.",
+        q: "How much does it cost to ship a gym machine?",
+        a: "There is no flat rate. Freight depends on the machine's weight and size, the distance and any delivery services such as liftgate or inside delivery. Request a freight quote on the specific listing before you buy.",
       },
       {
-        q: "Is white-glove delivery worth it?",
-        a: "For heavy machines and stairs, often yes.",
+        q: "Is gym equipment delivered inside my home?",
+        a: "Standard freight delivery is curbside. Inside delivery, stairs and white-glove setup are extra services that must be booked in advance with your quote.",
+      },
+      {
+        q: "Do I need a liftgate for delivery?",
+        a: "Usually, yes, if you don't have a loading dock or forklift. Without a liftgate, the driver has no safe way to get a heavy pallet off the truck.",
+      },
+      {
+        q: "Can I pick up used gym equipment myself?",
+        a: "Often, yes, and it is the cheapest option. Bring a suitable vehicle, ratchet straps, an appliance dolly and helpers for anything over 200 lb, since sellers generally can't load heavy machines alone.",
+      },
+      {
+        q: "What should I do if my equipment arrives damaged?",
+        a: "Note the damage on the delivery receipt before signing, photograph it immediately and contact the seller. Freight damage claims are far easier when the damage is recorded at delivery.",
       },
     ],
     related: [

@@ -136,21 +136,6 @@ export const priceSpecialtyExpansions: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "best-time-to-buy-fitness-equipment": [
-    {
-      heading: "Best Time to Buy by Equipment Type",
-      paragraphs: [
-        "Treadmills and ellipticals often see good deals during Black Friday, January promotions and summer clearance. Exercise bikes and rowers follow similar patterns. Free weights and racks are less seasonal, but holiday sales and free shipping promotions can save a lot on heavy items. Used equipment is available year-round, often from gyms upgrading or closing.",
-        "If you need equipment now, it's often better to buy than to wait months for a sale, especially if it helps you start training consistently.",
-      ],
-    },
-    {
-      heading: "Tips for Negotiating Prices",
-      paragraphs: [
-        "Local dealers and used sellers may negotiate, especially on floor models, end-of-season stock or bundles. Ask about free delivery, assembly or accessories.",
-      ],
-    },
-  ],
   "dumbbells-price-per-pound": [
     {
       heading: "What Affects Dumbbell Prices",
@@ -189,26 +174,6 @@ export const priceSpecialtyExpansions: Record<string, BlogBodySection[]> = {
       heading: "Our Recommendation",
       paragraphs: [
         "Walkers can save money; runners should invest in quality or buy used commercial.",
-      ],
-    },
-  ],
-  "cost-to-ship-gym-equipment": [
-    {
-      heading: "LTL Freight Explained",
-      paragraphs: [
-        "Less-than-truckload (LTL) freight is the most common way to ship heavy gym equipment. Your items share space on a truck with other shipments, which keeps costs lower than a dedicated truck. LTL shipments are usually palletized, and delivery times range from a few days to a couple of weeks. Residential delivery, liftgate service and inside delivery add fees.",
-      ],
-    },
-    {
-      heading: "Shipping Used Equipment",
-      paragraphs: [
-        "Used machines may need crating or careful wrapping to prevent damage. Ask the seller how items will be packed and who is responsible if something arrives damaged.",
-      ],
-    },
-    {
-      heading: "Free Shipping Offers",
-      paragraphs: [
-        "Free shipping is often built into the product price. Compare total delivered costs across sellers to find the best deal.",
       ],
     },
   ],
