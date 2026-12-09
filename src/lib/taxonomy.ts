@@ -14,11 +14,7 @@
 // type. Usage (Commercial / Home) stays an independent facet layered on top.
 
 export type DepartmentSlug =
-  | "strength-equipment"
-  | "cardio-equipment"
-  | "free-weights"
-  | "gym-accessories"
-  | "supplements";
+  "strength-equipment" | "cardio-equipment" | "free-weights" | "gym-accessories" | "supplements";
 
 export interface EquipmentType {
   slug: string;
@@ -611,3 +607,19 @@ export function normalizeBrandName(slug: string, name: string): string {
 
 /** Placeholder "brands" that mean "unbranded" — never given a brand page. */
 export const unbrandedSlugs = new Set(["commercial-grade", ""]);
+
+/**
+ * Research peptides (BPC-157, Melanotan, IGF-1 LR3…) are unapproved drugs —
+ * a site-wide trust risk with Google. Their pages stay live for buyers but
+ * are noindex and left out of the sitemap. Landro Labs is the peptide brand
+ * (its bacteriostatic water is filed under "supplies"), so the whole brand
+ * is covered.
+ */
+const noindexTypePaths = new Set(["supplements/peptides"]);
+export const noindexBrandSlugs = new Set(["landro-labs"]);
+
+export const isNoindexType = (department: string, type: string) =>
+  noindexTypePaths.has(`${department}/${type}`);
+
+export const isNoindexProduct = (p: { department: string; typeSlug: string; brandSlug: string }) =>
+  isNoindexType(p.department, p.typeSlug) || noindexBrandSlugs.has(p.brandSlug);

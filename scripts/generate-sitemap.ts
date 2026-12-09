@@ -14,9 +14,16 @@ import { readdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { createClient } from "@supabase/supabase-js";
 import { categories, guides, locations, solutions } from "@/data/catalog";
-import { blogPosts } from "@/data/blog";
+import { blogPosts, isPostIndexable } from "@/data/blog";
 import { SITE_URL } from "@/lib/seo";
-import { classifyProduct, departments, unbrandedSlugs } from "@/lib/taxonomy";
+import {
+  classifyProduct,
+  departments,
+  isNoindexProduct,
+  isNoindexType,
+  noindexBrandSlugs,
+  unbrandedSlugs,
+} from "@/lib/taxonomy";
 
 type ProductRow = {
   slug: string;
@@ -143,14 +150,31 @@ async function main() {
   for (const g of guides) paths.add(`/fitness-equipment-guide/${g.slug}`);
   for (const l of locations) paths.add(`/gym-equipment-for-sale/${l.slug}`);
   for (const s of solutions) paths.add(`/commercial-gym-equipment/${s.slug}`);
-  for (const p of blogPosts) paths.add(`/blog/${p.slug}`);
+  // Bulk-published posts are noindex (see isPostIndexable) — keep them out.
+  for (const p of blogPosts) if (isPostIndexable(p)) paths.add(`/blog/${p.slug}`);
 
   const products = await fetchProducts();
-  for (const { slug } of products) paths.add(`/equipment/${slug}`);
+  // Research peptides are noindex (see isNoindexProduct) — keep them out.
+  for (const p of products) {
+    const c = classifyProduct({
+      title: p.title,
+      category: p.category,
+      subcategory: p.subcategory,
+      muscleGroup: p.muscle_group,
+    });
+    const noindex = isNoindexProduct({
+      department: c.department,
+      typeSlug: c.type,
+      brandSlug: p.brand_slug,
+    });
+    if (!noindex) paths.add(`/equipment/${p.slug}`);
+  }
 
   // Brand pages: every brand with live stock (out-of-stock ones are noindex).
   const stockedBrands = new Set(
-    products.map((p) => p.brand_slug).filter((slug) => !unbrandedSlugs.has(slug)),
+    products
+      .map((p) => p.brand_slug)
+      .filter((slug) => !unbrandedSlugs.has(slug) && !noindexBrandSlugs.has(slug)),
   );
   for (const slug of stockedBrands) paths.add(`/brands/${slug}`);
 
@@ -168,7 +192,10 @@ async function main() {
     }),
   );
   const typePaths = departments.flatMap((d) =>
-    d.types.map((t) => `/${d.slug}/${t.slug}`).filter((path) => stockedTypes.has(path)),
+    d.types
+      .filter((t) => !isNoindexType(d.slug, t.slug))
+      .map((t) => `/${d.slug}/${t.slug}`)
+      .filter((path) => stockedTypes.has(path)),
   );
   for (const path of typePaths) paths.add(path);
 

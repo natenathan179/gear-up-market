@@ -3,7 +3,7 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 import { Calendar, Clock } from "lucide-react";
 import { Breadcrumbs } from "@/components/site/Bits";
 import { BlogSidebar } from "@/components/site/BlogSidebar";
-import { blogPosts, formatBlogDate, pickPostCoverImage } from "@/data/blog";
+import { blogPosts, isPostIndexable, formatBlogDate, pickPostCoverImage } from "@/data/blog";
 import { productsQueryOptions } from "@/lib/queries";
 import heroImg from "@/assets/hero-gym.webp";
 import { canonicalUrl } from "@/lib/seo";
@@ -39,7 +39,11 @@ function BlogIndex() {
 
   // Reversed so that, within a day, later-listed (newer) posts come first —
   // the sort is stable and treats same-date posts as equal.
-  let posts = [...blogPosts].reverse().sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  // Indexable posts first, so the listing links to them before noindexed ones.
+  let posts = [...blogPosts]
+    .reverse()
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    .sort((a, b) => Number(isPostIndexable(b)) - Number(isPostIndexable(a)));
   if (category) posts = posts.filter((p) => p.category === category);
   if (q) {
     const needle = q.trim().toLowerCase();

@@ -8,7 +8,7 @@ import { productsQueryOptions } from "@/lib/queries";
 import { countries, type CountryCode } from "@/lib/region";
 import { useRegion } from "@/lib/region-context";
 import { canonicalUrl, hreflangLinks } from "@/lib/seo";
-import { departmentBySlug, typeBySlug, unbrandedSlugs } from "@/lib/taxonomy";
+import { departmentBySlug, isNoindexType, typeBySlug, unbrandedSlugs } from "@/lib/taxonomy";
 
 /**
  * Shared loader for /<department>/<type> pages (and their /ca, /uk
@@ -59,7 +59,9 @@ export function typeHead(country: CountryCode, data: TypeLoaderData | undefined)
       { name: "twitter:description", content: description },
       // An empty type page is thin content — keep it reachable but unindexed
       // until inventory arrives.
-      ...(data.count === 0 ? [{ name: "robots", content: "noindex, follow" }] : []),
+      ...(data.count === 0 || isNoindexType(data.departmentSlug, data.typeSlug)
+        ? [{ name: "robots", content: "noindex, follow" }]
+        : []),
     ],
     links: [
       { rel: "canonical", href: canonicalUrl(path) },

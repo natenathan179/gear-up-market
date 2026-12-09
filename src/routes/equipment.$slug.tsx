@@ -12,7 +12,7 @@ import {
 } from "@/components/site/Bits";
 import { InquiryModal } from "@/components/site/InquiryModal";
 import { categoryBySlug } from "@/data/catalog";
-import { departmentBySlug, typeBySlug } from "@/lib/taxonomy";
+import { departmentBySlug, isNoindexProduct, typeBySlug } from "@/lib/taxonomy";
 import { productDetailQueryOptions } from "@/lib/queries";
 import { useCart } from "@/lib/cart";
 import { resizedImageUrl, type Product, type ProductSummary } from "@/lib/product-utils";
@@ -86,6 +86,7 @@ export const Route = createFileRoute("/equipment/$slug")({
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: title },
         { name: "twitter:description", content: description },
+        ...(isNoindexProduct(l) ? [{ name: "robots", content: "noindex, follow" }] : []),
       ],
       links: [{ rel: "canonical", href: canonicalUrl(`/equipment/${params.slug}`) }],
       scripts: [

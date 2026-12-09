@@ -7432,6 +7432,20 @@ export const blogPosts: BlogPost[] = withExpansions([
 
 export const blogPostBySlug = (slug: string) => blogPosts.find((p) => p.slug === slug);
 
+/**
+ * ~400 posts were bulk-published 2026-11-04…07 (mostly thin, off-topic
+ * supplement / peptide / wellness / workout content). Google impressions
+ * collapsed site-wide around 2026-11-24 — the pattern of a scaled-content
+ * demotion. Those posts stay readable but are noindex and left out of the
+ * sitemap. After rewriting one into original, equipment-focused content, add
+ * its slug to REINDEXED_POSTS to let Google index it again.
+ */
+const BULK_BATCH_START = "2026-11-04";
+const REINDEXED_POSTS = new Set<string>([]);
+
+export const isPostIndexable = (p: Pick<BlogPost, "slug" | "publishedAt">) =>
+  p.publishedAt < BULK_BATCH_START || REINDEXED_POSTS.has(p.slug);
+
 export const blogCategories = () =>
   Object.entries(
     blogPosts.reduce<Record<string, number>>((acc, p) => {

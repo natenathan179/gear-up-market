@@ -1,3 +1,4 @@
+import { noindexBrandSlugs } from "@/lib/taxonomy";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Breadcrumbs, PageHeader, SectionHeading } from "@/components/site/Bits";
 import { useSuspenseQuery } from "@tanstack/react-query";
@@ -33,7 +34,9 @@ export const Route = createFileRoute("/brands/$slug")({
         { name: "twitter:title", content: title },
         { name: "twitter:description", content: description },
         // An out-of-stock brand page is thin — reachable, but not indexed.
-        ...(loaderData.count === 0 ? [{ name: "robots", content: "noindex, follow" }] : []),
+        ...(loaderData.count === 0 || noindexBrandSlugs.has(params.slug)
+          ? [{ name: "robots", content: "noindex, follow" }]
+          : []),
       ],
       links: [{ rel: "canonical", href: canonicalUrl(`/brands/${params.slug}`) }],
       scripts: [

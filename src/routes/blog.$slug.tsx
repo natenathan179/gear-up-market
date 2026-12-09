@@ -4,7 +4,7 @@ import { Calendar, Clock, CheckCircle2 } from "lucide-react";
 import { Breadcrumbs, ListingCard } from "@/components/site/Bits";
 import { BlogSidebar } from "@/components/site/BlogSidebar";
 import { brandBySlug, categoryBySlug, guideBySlug, locationBySlug, solutionBySlug } from "@/data/catalog";
-import { blogPostBySlug, formatBlogDate, pickPostCoverImage, type BlogProductShowcase } from "@/data/blog";
+import { blogPostBySlug, isPostIndexable, formatBlogDate, pickPostCoverImage, type BlogProductShowcase } from "@/data/blog";
 import { productsQueryOptions } from "@/lib/queries";
 import { matchesCollection } from "@/lib/taxonomy";
 import { canonicalUrl } from "@/lib/seo";
@@ -31,6 +31,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:url", content: `/blog/${params.slug}` },
         { name: "twitter:title", content: title },
         { name: "twitter:description", content: p.metaDescription },
+        ...(isPostIndexable(p) ? [] : [{ name: "robots", content: "noindex, follow" }]),
       ],
       links: [{ rel: "canonical", href: canonicalUrl(`/blog/${params.slug}`) }],
       scripts: [

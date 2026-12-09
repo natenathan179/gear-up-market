@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { Search } from "lucide-react";
-import { blogCategories, blogPosts, formatBlogDate, pickPostCoverImage } from "@/data/blog";
+import { blogCategories, blogPosts, isPostIndexable, formatBlogDate, pickPostCoverImage } from "@/data/blog";
 import { productsQueryOptions } from "@/lib/queries";
 
 interface Promo {
@@ -21,7 +21,7 @@ export function BlogSidebar({ excludeSlug, promo }: { excludeSlug?: string; prom
   // the sort is stable and treats same-date posts as equal.
   const recent = [...blogPosts]
     .reverse()
-    .filter((p) => p.slug !== excludeSlug)
+    .filter((p) => p.slug !== excludeSlug && isPostIndexable(p))
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, 4);
 
