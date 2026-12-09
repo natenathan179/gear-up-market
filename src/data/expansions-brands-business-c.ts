@@ -75,14 +75,6 @@ export const brandBusinessExpansionsC: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "life-fitness-vs-precor": [
-    {
-      heading: "Member Preferences",
-      paragraphs: [
-        "Some members prefer the feel of Life Fitness treadmills, while others love Precor's EFX ellipticals and AMTs. Offering a mix gives members choice and helps keep them satisfied. Survey members or test machines with your staff before making big purchases.",
-      ],
-    },
-  ],
   "walkingpad-review": [
     {
       heading: "WalkingPad Setup Tips",

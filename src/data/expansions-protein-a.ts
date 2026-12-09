@@ -35,14 +35,6 @@ export const proteinExpansionsA: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "life-fitness-vs-precor": [
-    {
-      heading: "Final Tip",
-      paragraphs: [
-        "Ask local technicians which brand they service most; strong local support saves time and money.",
-      ],
-    },
-  ],
   "walkingpad-review": [
     {
       heading: "Final Tip",

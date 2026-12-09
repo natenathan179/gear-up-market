@@ -13,65 +13,119 @@ const priceNote =
 export const pricePosts: BlogPost[] = [
   {
     slug: "how-much-does-a-treadmill-cost",
-    title: "How Much Does a Treadmill Cost? Price Ranges Explained",
-    seoTitle: "How Much Does a Treadmill Cost? | Price Ranges",
+    title: "How Much Does a Treadmill Cost? New vs Used Price Guide",
+    seoTitle: "How Much Does a Treadmill Cost? New & Used Prices",
     metaDescription:
-      "How much does a treadmill cost? Treadmill price ranges for walking pads, home, premium and commercial treadmills, what you get at each level and a good treadmill price range.",
+      "Treadmill prices from walking pads to commercial gym models, new and used, what each price tier gets you, the hidden costs of owning one and how to decide what to spend.",
     excerpt:
-      "Treadmills range from a few hundred dollars to over $10,000. Here's what you get at each price point.",
+      "From $300 walking pads to $15,000 gym treadmills, here's what each price tier actually buys, what used commercial models cost and the extra costs most buyers forget.",
     category: "Buying Guides",
     heroImage: cardioImg,
-    readTime: "7 min read",
+    readTime: "9 min read",
     publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Treadmill Price Ranges",
-        paragraphs: [],
+        heading: "Treadmill Prices at a Glance",
+        paragraphs: [
+          "Treadmill prices span more than any other piece of cardio equipment because the category covers everything from under-desk walking pads to machines built to run 16 hours a day in a commercial gym. The table below shows typical new prices, then what the same class of machine usually sells for used.",
+        ],
         table: {
-          headers: ["Price Range", "Type", "What You Get"],
+          headers: ["Treadmill Class", "Typical New Price", "Typical Used Price", "Best For"],
           rows: [
+            ["Walking pad / under-desk", "$250 - $700", "$100 - $300", "Walking while working"],
             [
-              "$200 - $600",
-              "Walking pads, basic folding",
-              "Low speed, small motor, no or little incline",
+              "Entry folding home treadmill",
+              "$600 - $1,500",
+              "$150 - $500",
+              "Walking and light jogging",
             ],
-            ["$600 - $1,500", "Entry home treadmills", "2.5 - 3.0 CHP, some incline, folding"],
+            ["Mid-range home treadmill", "$1,500 - $3,000", "$500 - $1,500", "Regular running"],
             [
-              "$1,500 - $3,000",
-              "Mid-range home",
-              "3.0+ CHP, 20 x 60 belt, better cushioning, long warranties",
-            ],
-            [
-              "$3,000 - $6,000",
               "Premium / light commercial",
-              "Heavy frames, AC motors or premium DC, high capacity",
+              "$3,000 - $6,000",
+              "$1,000 - $2,500",
+              "Heavy home use, studios",
             ],
-            ["$6,000 - $15,000+", "New commercial", "Gym-grade, built for all-day use"],
             [
-              "$1,500 - $5,000",
-              "Used / refurbished commercial",
-              "Gym-grade durability at a discount",
+              "Full commercial gym treadmill",
+              "$7,000 - $15,000+",
+              "$600 - $5,000",
+              "Gyms, and home buyers who want gym-grade",
             ],
           ],
         },
       },
       {
-        heading: "A Good Treadmill Price Range",
+        heading: "What You Get as the Price Goes Up",
         paragraphs: [
-          "For most home users, $1,200 to $2,500 buys a reliable treadmill with a strong motor and good warranty. Runners should budget toward the upper end. A refurbished commercial treadmill is often the best value for heavy use.",
+          "Most of the money in a treadmill goes into four things you cannot see in a product photo: the motor, the running deck, the frame and the rollers. Screens and app subscriptions add to the price too, but they are the least important factor for how long the machine lasts.",
+        ],
+        list: [
+          "Motor: budget treadmills use small DC motors that heat up during long runs; commercial models use AC motors designed to run all day",
+          "Running surface: around 20 x 60 inches is comfortable for running; cheaper models are often narrower and shorter",
+          "Deck and cushioning: thicker, reversible decks and better shock absorption are easier on joints and last longer",
+          "Frame and user capacity: heavier steel frames stay stable at speed and handle heavier users",
+          "Rollers: larger rollers reduce belt and motor wear",
+          "Incline range: home models often top out at 10 - 12 percent; some go higher or add decline",
+          "Warranty: long motor and frame warranties are a good sign of build quality on new home models",
         ],
       },
       {
-        heading: "What Drives the Price",
-        list: [
-          "Motor size and type (continuous HP, AC vs DC)",
-          "Belt size and deck cushioning",
-          "Frame weight and user capacity",
-          "Incline and decline range",
-          "Screens and subscriptions",
-          "Warranty length",
+        heading: "The Used Commercial Option",
+        paragraphs: [
+          "Used commercial treadmills are the price outlier in the table: they cost thousands new, but gyms replace them on a schedule, so plenty reach the used market with years of life left. As of December 2026, the commercial treadmills on Gym Equipment Marketplace from Star Trac, Precor and Matrix were listed between $650 and $999, less than many new entry-level home treadmills.",
+          "The trade-off is size, weight and power. Commercial treadmills rarely fold, often weigh 400 lb or more and may need a dedicated 20-amp or 220-volt circuit. If you have the space and the electrical supply, a used commercial machine is usually the best value per dollar for regular runners. Read our used treadmill guide for the full inspection checklist before you buy.",
         ],
-        paragraphs: [],
+        cta: {
+          label: "Read the Used Treadmill Checklist",
+          to: "/blog/$slug",
+          params: { slug: "used-treadmill" },
+        },
+      },
+      {
+        heading: "Costs Beyond the Sticker Price",
+        table: {
+          headers: ["Cost", "Typical Range", "Notes"],
+          rows: [
+            [
+              "Delivery and installation",
+              "$0 - $300+",
+              "Higher for heavy commercial units and stairs",
+            ],
+            ["Treadmill mat", "$40 - $120", "Protects floors and reduces noise"],
+            [
+              "Silicone lubricant (home models)",
+              "$10 - $20 per year",
+              "Follow the manual's schedule",
+            ],
+            [
+              "Electrical work, if needed",
+              "$150 - $600+",
+              "Dedicated circuits for commercial treadmills",
+            ],
+            [
+              "Replacement belt and deck",
+              "$200 - $600 in parts",
+              "Eventual wear items, especially on used units",
+            ],
+            ["App subscription", "$0 - $45 per month", "Optional on most models"],
+          ],
+        },
+        paragraphs: [
+          "Subscriptions are the cost buyers forget most. A treadmill that relies on a monthly membership to unlock workouts can cost more over five years than a pricier machine without one.",
+        ],
+      },
+      {
+        heading: "How Much Should You Spend?",
+        list: [
+          "Walking only, limited space: a walking pad or entry folding treadmill is enough",
+          "Jogging a few times a week: aim for a solid mid-range home treadmill or a used light-commercial model",
+          "Running most days, or more than one user: a new premium model or a used commercial treadmill",
+          "Equipping a gym, hotel or studio: commercial treadmills only, new or refurbished with a warranty",
+        ],
+        paragraphs: [
+          "Match the motor and running surface to how you will use it, then decide whether you would rather spend the savings from buying used on extras like a mat, a heart rate monitor or a few months of training plans.",
+        ],
         cta: {
           label: "Shop Treadmills",
           to: "/cardio-equipment/$type",
@@ -79,15 +133,27 @@ export const pricePosts: BlogPost[] = [
         },
       },
     ],
-    finalThoughts: `A treadmill can cost anything from $200 to over $10,000. Most people get the best value between $1,200 and $2,500 new, or from a refurbished commercial unit. Match the motor, belt and warranty to how you'll use it. ${priceNote}`,
+    finalThoughts: `A new treadmill costs anywhere from about $250 for a walking pad to over $15,000 for a commercial gym model, and most home runners are well served in the $1,500 to $3,000 range. If you have the space and power supply, a used commercial treadmill can deliver gym-grade build quality for less than a new entry-level machine. Budget for delivery, a mat and any electrical work before you buy. ${priceNote}`,
     faqs: [
       {
-        q: "Is a $500 treadmill worth it?",
-        a: "For walking, possibly. For regular running, it's usually underpowered.",
+        q: "What is a good price for a treadmill?",
+        a: "For regular home running, $1,500 to $3,000 new buys a treadmill with a capable motor, a full-size running surface and a solid warranty. For walking, a model under $1,000 is usually enough. A used commercial treadmill can cost less than either while being built for heavier use.",
       },
       {
-        q: "Why are commercial treadmills so expensive?",
-        a: "They're built with heavy frames and motors for constant use in gyms.",
+        q: "Why are commercial treadmills so expensive new?",
+        a: "They use AC motors, heavy steel frames, larger rollers and thicker decks built to run most of the day in a gym, plus commercial-grade consoles and service support. That build quality is also why they hold up well on the used market.",
+      },
+      {
+        q: "Is a cheap treadmill worth it?",
+        a: "For walking and occasional light jogging, yes. For regular running, budget treadmills tend to have small motors and short decks that wear out quickly, so a better home model or a used commercial unit is usually better value.",
+      },
+      {
+        q: "How long does a treadmill last?",
+        a: "Entry-level home treadmills often last a handful of years with regular use, better home models longer, and commercial treadmills are designed for years of daily gym use when the belt, deck and motor are maintained.",
+      },
+      {
+        q: "Should I buy a new or used treadmill?",
+        a: "Buy new if you want a long warranty, a folding design or app features. Buy used if you want the most durability for your money and can inspect the machine, especially a commercial model coming out of a gym.",
       },
     ],
     related: [
@@ -181,67 +247,115 @@ export const pricePosts: BlogPost[] = [
   },
   {
     slug: "power-rack-price",
-    title: "How Much Does a Power Rack Cost?",
-    seoTitle: "Power Rack Price | How Much Does a Squat Rack Cost?",
+    title: "How Much Does a Power Rack Cost? New and Used Prices",
+    seoTitle: "Power Rack Price Guide | New & Used Squat Rack Costs",
     metaDescription:
-      "How much does a power rack cost? Power rack and squat rack price ranges, what changes with price, cheap power rack red flags and where to save.",
+      "How much a power rack costs new and used, what changes as the price goes up (steel, hole spacing, safeties, attachments), the extras to budget for and how to inspect a used rack.",
     excerpt:
-      "Racks range from $200 squat stands to $4,000 commercial cages. Here's what the money buys.",
+      "Racks run from $200 squat stands to $4,000+ commercial cages. Here's what the extra money buys, what used racks really sell for and how to check one before you buy.",
     category: "Buying Guides",
     heroImage: strengthImg,
-    readTime: "6 min read",
+    readTime: "8 min read",
     publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Rack Price Ranges",
-        paragraphs: [],
+        heading: "Power Rack Price Ranges",
+        paragraphs: [
+          "A power rack is the centerpiece of most home and garage gyms, and the price spread is wide because racks range from bolt-together stands to commercial cages built for a busy weight room. The upright size and steel gauge are the quickest way to tell which class a rack falls into.",
+        ],
         table: {
-          headers: ["Type", "Price Range"],
+          headers: ["Rack Type", "Typical New Price", "Typical Used Price"],
           rows: [
-            ["Squat stands", "$150 - $500"],
-            ["Folding wall-mounted rack", "$300 - $900"],
-            ["Budget power rack (2 x 2 in, 12 - 14 gauge)", "$250 - $500"],
-            ["Mid-range power rack (2 x 3 in, 11 gauge)", "$600 - $1,200"],
-            ["Premium / commercial rack (3 x 3 in, 11 gauge)", "$1,200 - $4,000+"],
+            ["Squat stands", "$150 - $500", "$75 - $250"],
+            ["Folding wall-mounted rack", "$300 - $900", "$150 - $500"],
+            ["Budget power rack (2 x 2 in uprights)", "$250 - $500", "$100 - $300"],
+            ["Mid-range power rack (2 x 3 in, 11 gauge)", "$600 - $1,200", "$300 - $700"],
+            [
+              "Commercial power rack or half rack (3 x 3 in, 11 gauge)",
+              "$1,200 - $4,000+",
+              "$400 - $1,500",
+            ],
           ],
         },
       },
       {
         heading: "What You Pay More For",
         list: [
-          "Thicker steel and larger uprights",
-          "Westside hole spacing through the bench zone",
-          "Laser-cut numbers and better finishes",
-          "Attachment ecosystem",
-          "Higher weight capacity and stability",
+          "Thicker, larger steel: 2 x 3 inch and 3 x 3 inch uprights in 11-gauge steel are far stiffer than 2 x 2 inch tubing",
+          "Hole spacing: tighter spacing through the bench press zone lets you set the J-hooks and safeties exactly where you need them",
+          "Safeties: pin-and-pipe, strap or flip-down safeties that can actually catch a failed rep",
+          "Stability: bolt-down options, weighted bases or wider footprints that stop the rack walking during heavy lifts",
+          "Attachments: dip bars, landmines, pulley systems and plate storage that fit the rack's tube size and hole size",
+          "Finish and details: powder coat quality, numbered uprights and protective J-hook liners",
         ],
-        paragraphs: [],
+        paragraphs: [
+          "Attachment compatibility is easy to overlook. Racks use different tube sizes and hole diameters, so check that the accessories you want are made for your exact rack before you buy it.",
+        ],
       },
       {
-        heading: "Cheap Power Rack Red Flags",
-        list: [
-          "Thin 14-gauge steel or flimsy safeties",
-          "No listed weight capacity",
-          "Plastic J-hook liners that crack quickly",
-          "Wobbly frames in reviews",
+        heading: "What Used Racks Really Sell For",
+        paragraphs: [
+          "Steel racks have almost nothing to wear out, which makes them one of the safest things to buy used. As of December 2026, the power and squat racks listed on Gym Equipment Marketplace, including commercial-grade, Pro Elite, Ironclad and Precor racks, were priced between $199 and $500, well under the cost of a comparable new rack plus shipping.",
+          "Shipping is a big part of why used racks are good value. A new commercial rack can add hundreds of dollars in freight, while a local used rack can often be picked up and reassembled in an afternoon.",
         ],
-        paragraphs: [],
         cta: {
           label: "Shop Power Racks",
           to: "/strength-equipment/$type",
           params: { type: "power-racks" },
         },
       },
+      {
+        heading: "How to Inspect a Used Power Rack",
+        list: [
+          "Look closely at welds, especially at the base and where crossmembers join the uprights, for cracks",
+          "Check the uprights are straight by sighting down each one",
+          "Make sure the holes are round and not elongated by years of heavy loading",
+          "Test the J-hooks and safeties: they should seat fully and lock without forcing",
+          "Surface rust can be cleaned and touched up; deep pitting or flaking steel cannot",
+          "Confirm all bolts, nuts and pull pins are included, and note the hardware size for replacements",
+          "Measure the height and footprint, including room above for pull-ups, before you take it home",
+        ],
+        paragraphs: [],
+      },
+      {
+        heading: "Extras to Budget For",
+        table: {
+          headers: ["Item", "Typical Cost", "Why It Matters"],
+          rows: [
+            ["Olympic barbell", "$150 - $400", "Most racks are sold without one"],
+            ["Weight plates", "$1 - $3 per lb", "Often the biggest cost of a rack setup"],
+            ["Flat or adjustable bench", "$150 - $500", "Needed for bench press inside the rack"],
+            ["Rubber flooring", "$2 - $5 per sq ft", "Protects floors and the rack's base"],
+            ["Anchoring hardware", "$20 - $60", "For racks that bolt to the floor"],
+          ],
+        },
+        paragraphs: [
+          "Our home gym cost calculator adds these up for you, based on the equipment you choose.",
+        ],
+        cta: { label: "Try the Home Gym Cost Calculator", to: "/tools/home-gym-cost-calculator" },
+      },
     ],
-    finalThoughts: `A quality power rack typically costs $600 to $1,200, with budget racks around $300 to $500 and commercial cages much more. Prioritize steel gauge, safeties and stability, and consider used racks for big savings. ${priceNote}`,
+    finalThoughts: `A new power rack costs about $250 to $500 at the budget end, $600 to $1,200 for a solid 11-gauge home rack and well over $1,200 for commercial cages. Used racks are some of the best value in strength equipment because steel barely wears; inspect the welds, holes and safeties and you can save a large share of the new price and shipping. ${priceNote}`,
     faqs: [
       {
-        q: "Is a $300 power rack safe?",
-        a: "Some are fine for moderate loads. Check gauge, capacity and reviews.",
+        q: "How much should I spend on a power rack?",
+        a: "For most home lifters, $600 to $1,200 new buys an 11-gauge rack with 2 x 3 inch or larger uprights, good safeties and room to add attachments. A used commercial rack can offer similar or better strength for less.",
+      },
+      {
+        q: "Is a cheap power rack safe?",
+        a: "Some budget racks are fine for moderate weights. Check the listed weight capacity, steel gauge and upright size, and make sure the safeties are strong enough to catch a failed lift.",
+      },
+      {
+        q: "Is it safe to buy a used power rack?",
+        a: "Yes, if the welds are intact, the uprights are straight, the holes are not stretched and the J-hooks and safeties lock properly. Steel racks have very few parts that wear out.",
+      },
+      {
+        q: "What is the difference between a power rack and a squat rack?",
+        a: "A power rack is a four-post cage with safeties on both sides, so you can lift inside it. A squat rack or squat stand is a lighter two-post design that takes less space but offers less protection when training alone.",
       },
       {
         q: "Do power racks hold their value?",
-        a: "Yes. Quality steel racks resell well.",
+        a: "Well-built steel racks hold their value better than most gym equipment, which is good news whether you are buying used or plan to sell later.",
       },
     ],
     related: [
@@ -424,47 +538,125 @@ export const pricePosts: BlogPost[] = [
   },
   {
     slug: "used-treadmill",
-    title: "Used Treadmill Prices and What to Check Before Buying",
-    seoTitle: "Used Treadmill Prices | What to Check Before You Buy",
+    title: "Buying a Used Treadmill: Prices, Inspection Checklist and Red Flags",
+    seoTitle: "Used Treadmill Prices & 15-Point Inspection Checklist",
     metaDescription:
-      "Buying a used treadmill? Typical used and refurbished treadmill prices, what to inspect before you buy and red flags to avoid.",
+      "What a used treadmill really costs, from home models to gym-grade Precor, Matrix and Star Trac units, plus a step-by-step inspection checklist and the faults that cost the most to fix.",
     excerpt:
-      "A used treadmill can save you thousands, if you know what to check. Here's the buyer's checklist.",
+      "Used commercial treadmills sell for a fraction of their new price, but only if you know what to test. Real price ranges, a hands-on checklist and the repairs to budget for.",
     category: "Used Equipment",
     heroImage: cardioImg,
-    readTime: "7 min read",
+    readTime: "9 min read",
     publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Typical Used Treadmill Prices",
-        paragraphs: [],
+        heading: "What Used Treadmills Actually Sell For",
+        paragraphs: [
+          "Used treadmill prices fall into two very different markets. Home treadmills lose value quickly because their motors, decks and electronics are built for a few hours a week. Commercial treadmills from brands like Precor, Life Fitness, Matrix and Star Trac are built to run all day in a gym, so a well-kept used unit still has years of life left, and that is where the real bargains are.",
+          "Within commercial treadmills there is also a big gap between as-is units sold straight out of a gym and dealer-refurbished units. As-is machines from a gym closeout or upgrade often sell for under $1,000. A refurbisher who replaces the belt and deck, services the motor and adds a short warranty typically charges two to four times that.",
+        ],
         table: {
-          headers: ["Type", "Typical Used Price"],
+          headers: ["Type of Used Treadmill", "Typical Asking Price", "What You're Paying For"],
           rows: [
-            ["Basic home treadmill", "$150 - $500"],
-            ["Mid-range home treadmill", "$500 - $1,200"],
-            ["Refurbished commercial treadmill", "$1,500 - $5,000"],
-            ["Late-model commercial treadmill", "$3,000 - $7,000"],
+            [
+              "Basic folding home treadmill",
+              "$100 - $400",
+              "Light walking use; short remaining life",
+            ],
+            [
+              "Mid-range home treadmill",
+              "$400 - $1,200",
+              "Better motor and deck; check warranty transfer",
+            ],
+            [
+              "As-is commercial treadmill (gym closeout)",
+              "$600 - $1,500",
+              "Gym-grade frame and AC motor; you handle any servicing",
+            ],
+            [
+              "Dealer-refurbished commercial treadmill",
+              "$1,500 - $5,000",
+              "New belt/deck, serviced drive, usually a 30 - 90 day warranty",
+            ],
           ],
         },
       },
       {
-        heading: "What to Check Before Buying",
-        list: [
-          "Run it at multiple speeds: listen for grinding, squealing or surging",
-          "Test incline up and down",
-          "Check belt condition for fraying, glazing or slipping",
-          "Inspect the deck for wear and the frame for cracks",
-          "Check the console for error codes",
-          "Ask about age, usage hours and maintenance history",
-          "Confirm the motor type and electrical requirements",
+        heading: "Real Listings on Our Marketplace",
+        paragraphs: [
+          "As of December 2026, the used commercial treadmills listed on Gym Equipment Marketplace were a Star Trac Pro at $650, a Precor TRM 885 at $750 and a Matrix commercial treadmill at $999, all graded Very Good. Those prices sit at the as-is end of the table above, which is typical for equipment coming straight out of a working facility.",
+          "Inventory changes daily, so treat those numbers as a snapshot. Our live Used Gym Equipment Price Index shows the current median asking price for every equipment type we carry.",
         ],
-        paragraphs: [],
+        cta: { label: "See the Used Price Index", to: "/used-gym-equipment-prices" },
       },
       {
-        heading: "Refurbished vs Used",
+        heading: "Before You Go: Check Your Space and Power",
         paragraphs: [
-          "Refurbished treadmills are inspected, serviced and often given new belts, decks or parts, usually with a warranty. Used 'as-is' treadmills cost less but carry more risk.",
+          "Commercial treadmills are big, heavy machines, and the most common mistake buyers make has nothing to do with the treadmill itself. Many weigh 400 lb or more, are around 80 inches long and do not fold, so measure doorways, stairs and the final spot before you commit, and plan for at least two strong helpers or a delivery service.",
+          "Power is the other surprise. Most commercial treadmills want a dedicated 20-amp circuit, and some models need 220 to 240 volts. Ask the seller for the model number, look up its electrical requirements in the owner's manual and have an electrician confirm your outlet before pickup day.",
+        ],
+      },
+      {
+        heading: "The Hands-On Inspection Checklist",
+        paragraphs: [
+          "If you can, see the treadmill running before you pay. Wear shoes you can walk and jog in, and give yourself 15 minutes.",
+        ],
+        list: [
+          "Power it on and check the console for error codes or dead display segments",
+          "Walk at 2 to 3 mph for a few minutes, then jog at 5 to 6 mph and run briefly at 8+ mph if you can",
+          "Listen for grinding, thumping or a motor that labors or surges under your foot strike",
+          "Plant your foot hard while walking: the belt should not hesitate or slip",
+          "Run the incline from zero to maximum and back; it should move smoothly without clicking",
+          "Look at the belt edges for fraying and the surface for a shiny, glazed finish",
+          "Lift the belt edge and feel the deck: it should be smooth and slightly waxy, not dry or grooved",
+          "Check that the belt tracks in the center and does not drift to one side",
+          "Test the emergency stop clip and stop button",
+          "Check the heart rate grips and any fan, if fitted",
+          "Inspect the frame, welds and motor hood for cracks or heavy rust",
+          "Ask how many hours or miles it has logged (many commercial consoles store this in a service menu)",
+          "Ask for any service records and when the belt and deck were last replaced",
+          "Confirm the model number and that parts are still available for it",
+          "Get the seller's description of condition in writing on the listing or invoice",
+        ],
+      },
+      {
+        heading: "Faults That Cost the Most to Fix",
+        paragraphs: [
+          "Not every fault is a deal breaker. A worn belt and deck are normal wear parts and can be negotiated off the price. Electrical faults are a different story, because a failed motor controller or drive board on a commercial treadmill can cost as much as the treadmill itself.",
+        ],
+        table: {
+          headers: ["Problem", "Common Symptom", "How Serious"],
+          rows: [
+            [
+              "Worn belt",
+              "Fraying edges, slipping on foot strike",
+              "Routine wear part - negotiate",
+            ],
+            [
+              "Worn deck",
+              "Belt drags, motor strains, deck feels rough",
+              "Usually replaced with the belt",
+            ],
+            ["Drive belt or rollers", "Thumping, squealing, belt hesitation", "Moderate repair"],
+            ["Incline motor", "Incline stuck, slow or clicking", "Moderate repair"],
+            [
+              "Motor controller / drive board",
+              "Error codes, speed surging, shutting off",
+              "Expensive - walk away or price accordingly",
+            ],
+            [
+              "Drive motor",
+              "Burning smell, labored running at speed",
+              "Expensive - walk away or price accordingly",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "As-Is or Refurbished?",
+        paragraphs: [
+          "Buy as-is if you are handy, can inspect the machine in person and want the lowest price; budget a few hundred dollars for a new belt, deck or service visit in the first year. Choose a refurbished unit if you need it delivered and working with a warranty, or if you are equipping a facility where downtime costs you members.",
+          "Either way, a used commercial treadmill usually outlasts a new budget home model at a similar price, because its frame, motor and rollers are built for thousands of hours of use.",
         ],
         cta: {
           label: "Shop Treadmills",
@@ -473,15 +665,27 @@ export const pricePosts: BlogPost[] = [
         },
       },
     ],
-    finalThoughts: `A used treadmill can be a great deal, especially a refurbished commercial model. Test every speed and incline, inspect the belt and deck and ask for maintenance history before you buy. ${priceNote}`,
+    finalThoughts: `The best used treadmill deals are commercial machines coming out of gyms: as-is units often list under $1,000, while refurbished ones cost more but come serviced and under warranty. Check your space and electrical supply first, test the treadmill at walking and running speeds, and price in a belt and deck if they are worn. Walk away from electrical faults. ${priceNote}`,
     faqs: [
       {
-        q: "Is it worth buying a used treadmill?",
-        a: "Yes, if it's tested and well maintained, especially commercial models.",
+        q: "Is it worth buying a used commercial treadmill for home use?",
+        a: "Often, yes. A used commercial treadmill has a heavier frame, an AC motor and parts built for gym use, so it usually outlasts a new budget home treadmill at a similar price. Make sure you have the floor space, a suitable electrical circuit and a way to move a machine that can weigh 400 lb or more.",
       },
       {
-        q: "How long do treadmills last?",
-        a: "Home treadmills often last 7 to 12 years; commercial ones much longer with service.",
+        q: "How much should I pay for a used commercial treadmill?",
+        a: "As-is units from gym closeouts commonly sell for roughly $600 to $1,500, while dealer-refurbished treadmills with a new belt and deck and a short warranty usually cost $1,500 to $5,000, depending on the model's age and console.",
+      },
+      {
+        q: "How many hours can a commercial treadmill last?",
+        a: "With regular belt, deck and motor maintenance, commercial treadmills are designed for many years of daily gym use. Condition and service history matter more than age, so ask for the logged hours and maintenance records.",
+      },
+      {
+        q: "Can I plug a commercial treadmill into a normal outlet?",
+        a: "Sometimes, but many commercial treadmills require a dedicated 20-amp circuit and some need 220 to 240 volts. Check the model's electrical requirements in the owner's manual and confirm your outlet with an electrician before buying.",
+      },
+      {
+        q: "What is the most expensive treadmill repair?",
+        a: "Electrical failures, such as a motor controller board or the drive motor itself, are typically the most expensive. Belts and decks are normal wear parts and much cheaper to replace.",
       },
     ],
     related: [
@@ -735,55 +939,117 @@ export const pricePosts: BlogPost[] = [
   },
   {
     slug: "commercial-gym-equipment-prices",
-    title: "Commercial Gym Equipment Price List",
-    seoTitle: "Commercial Gym Equipment Prices | Price List",
+    title: "Commercial Gym Equipment Prices: New vs Used (2026 Price List)",
+    seoTitle: "Commercial Gym Equipment Prices | New vs Used Price List",
     metaDescription:
-      "Commercial gym equipment prices: a price list for commercial treadmills, ellipticals, bikes, selectorized machines, racks and free weights, new and used.",
-    excerpt: "Planning a facility? Here's what commercial equipment typically costs, new and used.",
+      "What commercial gym equipment costs new versus used: real asking prices for used selectorized machines, leg presses, cardio and racks from our listings, plus how to budget a full facility.",
+    excerpt:
+      "New commercial equipment is expensive. Used machines out of working gyms often sell for a fraction of the price. Here's a price list built from real listings, plus how to budget a facility.",
     category: "Buying Guides",
     heroImage: commercialImg,
-    readTime: "8 min read",
+    readTime: "10 min read",
     publishedAt: "2026-11-07",
     body: [
       {
-        heading: "Commercial Equipment Price List",
-        paragraphs: [],
+        heading: "New Commercial Equipment Price Ranges",
+        paragraphs: [
+          "New commercial equipment is priced for gyms that run it all day, every day, with warranties and service contracts to match. These are typical list price ranges for new equipment from major commercial brands; package deals for a full facility are usually lower per piece.",
+        ],
         table: {
-          headers: ["Equipment", "New", "Used / Refurbished"],
+          headers: ["Equipment", "Typical New Price"],
           rows: [
-            ["Commercial treadmill", "$6,000 - $15,000", "$1,500 - $6,000"],
-            ["Commercial elliptical", "$5,000 - $10,000", "$1,200 - $4,000"],
-            ["Upright / recumbent bike", "$2,500 - $6,000", "$600 - $2,500"],
-            ["Stair climber", "$6,000 - $12,000", "$2,000 - $6,000"],
-            ["Selectorized strength machine", "$3,500 - $8,000", "$1,000 - $3,500"],
-            ["Plate-loaded machine", "$2,500 - $7,000", "$1,000 - $3,500"],
-            ["Commercial power rack", "$1,500 - $5,000", "$700 - $2,500"],
-            ["Functional trainer", "$3,000 - $7,000", "$1,200 - $3,500"],
-            ["Dumbbell set 5 - 100 lb (urethane)", "$8,000 - $15,000", "$4,000 - $8,000"],
+            ["Commercial treadmill", "$7,000 - $15,000+"],
+            ["Commercial elliptical or cross-trainer", "$5,000 - $10,000"],
+            ["Upright or recumbent bike", "$2,500 - $6,000"],
+            ["Stair climber", "$6,000 - $12,000"],
+            ["Selectorized strength machine (single station)", "$3,500 - $8,000"],
+            ["Plate-loaded machine", "$2,500 - $7,000"],
+            ["Commercial power rack or half rack", "$1,500 - $5,000"],
+            ["Functional trainer / cable crossover", "$3,000 - $8,000"],
+            ["Commercial bench", "$500 - $1,500"],
           ],
         },
       },
       {
-        heading: "How to Stretch Your Budget",
+        heading: "What Used Commercial Equipment Really Sells For",
+        paragraphs: [
+          "Used prices are where most new gyms and serious home buyers find their budget. The figures below are not estimates: they are the asking prices of used commercial equipment listed on Gym Equipment Marketplace in December 2026, mostly from brands like Precor, Life Fitness, Matrix, Hammer Strength, Cybex and Star Trac, grouped by equipment type.",
+        ],
+        table: {
+          headers: ["Equipment Type", "Listings", "Median Asking Price", "Price Range"],
+          rows: [
+            ["Arm machines (curl, triceps)", "22", "$750", "$350 - $2,100"],
+            ["Chest press machines", "17", "$575", "$299 - $4,400"],
+            ["Leg press and hack squat machines", "16", "$1,350", "$115 - $6,000"],
+            ["Shoulder press and lateral raise", "15", "$750", "$275 - $1,399"],
+            ["Leg extension and leg curl", "14", "$887", "$499 - $3,000"],
+            ["Lat pulldown machines", "11", "$575", "$299 - $1,799"],
+            ["Cable machines", "9", "$599", "$200 - $2,299"],
+            ["Ellipticals and cross-trainers", "9", "$399", "$225 - $775"],
+            ["Seated row machines", "7", "$775", "$399 - $1,999"],
+            ["Racks, power towers and Smith machines", "6", "$349", "$155 - $1,150"],
+            ["Commercial treadmills", "3", "$750", "$650 - $999"],
+          ],
+        },
+      },
+      {
+        heading: "Why Used Is So Much Cheaper",
+        paragraphs: [
+          "Gyms replace equipment on schedules driven by leases, rebrands and member expectations, not because the machines are worn out. Selectorized strength machines in particular have simple, durable mechanics: a steel frame, a weight stack, cables and pulleys. Cables, pulleys and upholstery are inexpensive to replace, so a used machine can work like new for many more years.",
+          "Cardio equipment has more electronics, so condition matters more. Prices for used treadmills and ellipticals vary with console type and how much servicing the unit needs. Our used treadmill guide covers what to check.",
+        ],
+        cta: { label: "See the Live Used Price Index", to: "/used-gym-equipment-prices" },
+      },
+      {
+        heading: "How to Budget a Facility",
+        paragraphs: [
+          "Equipment is only one line of a gym budget, but it is usually the biggest single purchase. A realistic way to plan is to price a full floor both new and used, then decide where new equipment is worth the premium.",
+        ],
         list: [
-          "Buy refurbished cardio from top brands",
-          "Mix new free weights with used machines",
-          "Ask about package pricing for full facility orders",
-          "Consider financing or leasing for cash flow",
+          "List every station you need by zone: cardio, selectorized strength, plate-loaded, free weights and functional training",
+          "Price strength machines used first: they offer the biggest savings and the least risk",
+          "Buy new where warranties matter most: high-use treadmills and anything with complex electronics",
+          "Buy free weights and benches new or used based on condition: dumbbells and plates barely wear",
+          "Add delivery, installation and rigging: heavy machines may need a freight elevator or professional movers",
+          "Budget flooring: rubber flooring for strength areas and drop zones",
+          "Keep a maintenance reserve for cables, upholstery and cardio servicing",
+        ],
+      },
+      {
+        heading: "Checking Used Commercial Equipment",
+        list: [
+          "Run each selectorized machine through its full range with a moderate load: the stack should rise and fall smoothly",
+          "Inspect cables for fraying and pulleys for wobble or noise",
+          "Check upholstery for tears: recovering pads is cheap but worth negotiating on",
+          "Confirm all pins, handles and adjustment pop-pins are included",
+          "For cardio, test the console, every resistance or speed level and the heart rate sensors",
+          "Ask for model numbers so you can confirm parts availability",
         ],
         paragraphs: [],
         cta: { label: "Shop Commercial Equipment", to: "/commercial-gym-equipment" },
       },
     ],
-    finalThoughts: `Commercial gym equipment prices vary widely, but buying used or refurbished from top brands can cut costs by 40 to 70 percent. Use this price list to budget, then compare current listings and package quotes. ${priceNote}`,
+    finalThoughts: `New commercial gym equipment typically costs $2,500 to $15,000 per piece, but used machines coming out of working gyms sell for a fraction of that. On our marketplace, the median used chest press was listed at $575 and the median leg press at about $1,350 in December 2026. Buy strength machines used, consider new for the highest-use cardio, and budget for delivery, flooring and maintenance. ${priceNote}`,
     faqs: [
       {
-        q: "How much does commercial gym equipment cost overall?",
-        a: "A small gym can spend $50,000 to $150,000+; larger clubs much more.",
+        q: "How much does it cost to equip a small commercial gym?",
+        a: "It depends heavily on size and how much you buy new. Outfitting a small gym entirely new commonly runs into six figures, while buying most strength machines used can reduce the equipment budget dramatically. Price your full equipment list both ways before deciding.",
       },
       {
-        q: "Is used commercial equipment reliable?",
-        a: "Yes, when properly refurbished and serviced.",
+        q: "How much does a used commercial strength machine cost?",
+        a: "On our marketplace in December 2026, used selectorized machines such as chest presses, lat pulldowns and shoulder presses had median asking prices of roughly $575 to $775, while leg presses had a median of about $1,350.",
+      },
+      {
+        q: "Is used commercial gym equipment reliable?",
+        a: "Generally, yes. Commercial machines are built for constant use, and strength machines in particular have few parts that wear out. Inspect cables, pulleys and upholstery, and choose serviced units for cardio equipment with complex electronics.",
+      },
+      {
+        q: "Which commercial equipment should I buy new?",
+        a: "High-use treadmills and other cardio machines with complex electronics are where new warranties and service contracts are most valuable. Strength machines, benches, racks and free weights are usually the best items to buy used.",
+      },
+      {
+        q: "Do used commercial machines come with a warranty?",
+        a: "As-is equipment from gym closeouts usually does not; dealer-refurbished equipment often includes a short warranty. Always confirm the terms with the seller before you buy.",
       },
     ],
     related: [

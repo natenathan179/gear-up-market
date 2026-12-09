@@ -2,26 +2,12 @@ import type { BlogBodySection } from "@/data/blog";
 
 /** Expansion sections: final price/specialty top-ups and the equipment-for-goals cluster. */
 export const specialtyGoalExpansions: Record<string, BlogBodySection[]> = {
-  "how-much-does-a-treadmill-cost": [
-    {
-      heading: "Final Tip",
-      paragraphs: [
-        "Compare total delivered cost, including shipping and assembly, before choosing a treadmill.",
-      ],
-    },
-  ],
   "how-much-does-a-home-gym-cost": [
     {
       heading: "Final Tip",
       paragraphs: [
         "Write a prioritized list before shopping so impulse buys don't eat into the budget for essentials like a rack and flooring.",
       ],
-    },
-  ],
-  "power-rack-price": [
-    {
-      heading: "Final Tip",
-      paragraphs: ["Check whether safeties and J-hooks are included before comparing rack prices."],
     },
   ],
   "dumbbells-price-per-pound": [
@@ -37,14 +23,6 @@ export const specialtyGoalExpansions: Record<string, BlogBodySection[]> = {
       heading: "Rowing Machine Deals",
       paragraphs: [
         "Rowers often go on sale during Black Friday and January. Used air rowers rarely drop far in price because they last so long, so a fair used price is still good value. Factor in delivery when buying second hand, as rowers are long and awkward to transport.",
-      ],
-    },
-  ],
-  "used-treadmill": [
-    {
-      heading: "Used Treadmill Maintenance After Purchase",
-      paragraphs: [
-        "Clean the treadmill, lubricate the deck, check belt tension and alignment and tighten all bolts after delivery. Keep a maintenance log so you know when service is due.",
       ],
     },
   ],
@@ -75,14 +53,6 @@ export const specialtyGoalExpansions: Record<string, BlogBodySection[]> = {
       heading: "Our Recommendation",
       paragraphs: [
         "Get at least two shipping quotes for heavy items, ask about delivery service levels and inspect items carefully on arrival.",
-      ],
-    },
-  ],
-  "commercial-gym-equipment-prices": [
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "Mix refurbished premium cardio with quality strength equipment, ask for package quotes and plan for maintenance from day one. This approach gives members a great experience while protecting your budget.",
       ],
     },
   ],

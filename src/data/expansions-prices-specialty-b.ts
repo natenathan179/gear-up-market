@@ -66,14 +66,6 @@ export const priceSpecialtyExpansionsB: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "how-much-does-a-treadmill-cost": [
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "Set your budget based on how you'll use the treadmill. Walkers can do well around $800 to $1,500, runners should look at $1,500 to $3,000 and heavy users should consider a refurbished commercial treadmill. Prioritize motor quality, belt size and warranty over screens and gadgets.",
-      ],
-    },
-  ],
   "how-much-does-a-home-gym-cost": [
     {
       heading: "Building in Phases",
@@ -86,28 +78,6 @@ export const priceSpecialtyExpansionsB: Record<string, BlogBodySection[]> = {
       heading: "Our Recommendation",
       paragraphs: [
         "Invest most in the pieces you'll use every session: a rack, barbell, bench and dumbbells.",
-      ],
-    },
-  ],
-  "power-rack-price": [
-    {
-      heading: "Squat Stands vs Power Racks: Price and Safety",
-      paragraphs: [
-        "Squat stands are the cheapest way to squat and bench press with a barbell, but most lack full safety systems. Power racks cost more because they surround you with four uprights and long safety arms or straps, which catch the bar if you fail a rep. For anyone training alone, a power rack is worth the extra cost.",
-        "Half racks sit in between, offering good safety in a smaller footprint at a mid-range price.",
-      ],
-    },
-    {
-      heading: "Popular Power Rack Features and Their Cost",
-      paragraphs: [
-        "Features like Westside hole spacing, laser-cut numbers, multi-grip pull-up bars, built-in plate storage and attachment compatibility add to the price. Some racks are sold as bundles with safeties and J-hooks included, while others charge separately. Compare complete packages rather than the base rack price alone.",
-        "Shipping is also a major factor, since racks are heavy. Free shipping deals can make a slightly more expensive rack cheaper overall.",
-      ],
-    },
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "Buy the sturdiest rack you can afford with good safeties, and expand it with attachments later.",
       ],
     },
   ],
@@ -144,26 +114,6 @@ export const priceSpecialtyExpansionsB: Record<string, BlogBodySection[]> = {
       heading: "Our Recommendation",
       paragraphs: [
         "If you'll row regularly, invest in a quality air or water rower. If you'll row occasionally, a mid-range magnetic rower is fine.",
-      ],
-    },
-  ],
-  "used-treadmill": [
-    {
-      heading: "Red Flags When Buying Used",
-      paragraphs: [
-        "Walk away from treadmills with a burning smell, a motor that surges or hesitates, a belt that slips under load, error codes the seller can't explain, cracked frames or decks with deep grooves. Also be cautious if the seller won't let you test it running. A cheap price isn't a bargain if the treadmill needs a new motor or control board soon after you buy it.",
-      ],
-    },
-    {
-      heading: "How Much to Offer",
-      paragraphs: [
-        "Research the treadmill's original price and age, compare similar listings and factor in any repairs or delivery costs. Many used treadmills sell for a fraction of their original price, and sellers often expect some negotiation.",
-      ],
-    },
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "Buy from a reputable refurbisher when possible, especially for commercial models.",
       ],
     },
   ],
@@ -209,21 +159,6 @@ export const priceSpecialtyExpansionsB: Record<string, BlogBodySection[]> = {
       heading: "Local Pickup",
       paragraphs: [
         "Picking up equipment yourself can save significant money. Bring a suitable vehicle, straps, blankets and helpers.",
-      ],
-    },
-  ],
-  "commercial-gym-equipment-prices": [
-    {
-      heading: "Budgeting by Facility Size",
-      paragraphs: [
-        "A small studio or personal training space may need only a few racks, dumbbells and a couple of cardio machines. A mid-size gym typically needs rows of cardio, a complete selectorized circuit and a free weight area. Large clubs add multiple circuits, specialty equipment and functional zones. Plan your member capacity first, then estimate how many of each machine you need.",
-        "Leave room in your budget for flooring, mirrors, storage and installation.",
-      ],
-    },
-    {
-      heading: "Maintenance Costs",
-      paragraphs: [
-        "Service contracts, replacement parts and cleaning supplies are ongoing costs. Budget for preventive maintenance to avoid expensive breakdowns.",
       ],
     },
   ],

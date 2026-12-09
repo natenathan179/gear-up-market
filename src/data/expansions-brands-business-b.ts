@@ -263,20 +263,6 @@ export const brandBusinessExpansionsB: Record<string, BlogBodySection[]> = {
       paragraphs: ["Titan for the lowest price; REP for consistency and support."],
     },
   ],
-  "life-fitness-vs-precor": [
-    {
-      heading: "Which Brand Is Best for Home Use?",
-      paragraphs: [
-        "Both brands sell commercial and some home models. For serious home gyms, refurbished commercial units from either brand offer outstanding durability. Check electrical requirements and delivery logistics, as commercial machines are heavy and may need dedicated circuits.",
-      ],
-    },
-    {
-      heading: "Our Recommendation",
-      paragraphs: [
-        "Choose based on the specific machine type and member preferences. Many gyms combine Life Fitness treadmills and strength with Precor ellipticals and AMTs.",
-      ],
-    },
-  ],
   "walkingpad-review": [
     {
       heading: "WalkingPad Pros and Cons",

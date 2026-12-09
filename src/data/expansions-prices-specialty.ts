@@ -116,27 +116,6 @@ export const priceSpecialtyExpansions: Record<string, BlogBodySection[]> = {
     },
   ],
   // ── Prices & Costs ────────────────────────────────────────────────────
-  "how-much-does-a-treadmill-cost": [
-    {
-      heading: "Hidden Costs of Owning a Treadmill",
-      paragraphs: [
-        "Beyond the purchase price, factor in delivery, assembly, an equipment mat, lubricant and possibly a dedicated electrical outlet. Some treadmills require a subscription to unlock workout programs or screens, which adds a monthly cost. Extended warranties can add peace of mind but increase the upfront price. Over several years, these extras can add a meaningful amount to the total cost of ownership.",
-        "On the other hand, a treadmill can save you money on gym memberships and commuting time, especially if you use it several times a week.",
-      ],
-    },
-    {
-      heading: "Is a More Expensive Treadmill Worth It?",
-      paragraphs: [
-        "For regular runners, heavier users and households with several people, a more expensive treadmill usually pays off through better durability, smoother running and longer warranties. For occasional walkers, a mid-range treadmill is usually enough. Buying a used commercial treadmill offers premium build quality at a lower price.",
-      ],
-    },
-    {
-      heading: "Treadmill Price by Brand Tier",
-      paragraphs: [
-        "Budget brands focus on walking and light jogging; mid-range brands offer solid running treadmills with good warranties; premium and commercial brands deliver gym-grade durability.",
-      ],
-    },
-  ],
   "how-much-does-a-home-gym-cost": [
     {
       heading: "Home Gym Cost by Space",
@@ -193,24 +172,6 @@ export const priceSpecialtyExpansions: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "used-treadmill": [
-    {
-      heading: "Where to Buy a Used Treadmill",
-      paragraphs: [
-        "Used treadmills are available from online marketplaces, local classifieds, fitness equipment dealers and gym liquidations. Dealers and refurbishers usually inspect and service machines and may offer warranties. Private sellers are cheaper but riskier. Wherever you buy, test the treadmill in person when possible and ask about delivery options.",
-      ],
-    },
-    {
-      heading: "Used Commercial Treadmill Considerations",
-      paragraphs: [
-        "Commercial treadmills are heavy, often need a dedicated 20-amp circuit and may require professional moving. Confirm your electrical setup and delivery path before buying. The reward is a machine built for decades of use.",
-      ],
-    },
-    {
-      heading: "Questions to Ask Sellers",
-      paragraphs: ["Ask how often it was used, when it was last serviced and why they're selling."],
-    },
-  ],
   "cheap-vs-expensive-treadmill": [
     {
       heading: "Long-Term Cost Comparison",
@@ -231,26 +192,6 @@ export const priceSpecialtyExpansions: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "commercial-gym-equipment-prices": [
-    {
-      heading: "Package Pricing for Full Facilities",
-      paragraphs: [
-        "Equipping a full gym is often cheaper as a package deal. Dealers may discount large orders that combine cardio, strength and free weights, and some include delivery, installation and service plans. Get quotes from several suppliers and compare total costs, warranties and service terms, not just the equipment price.",
-      ],
-    },
-    {
-      heading: "Lifespan and Replacement Planning",
-      paragraphs: [
-        "Commercial cardio typically needs replacement or refurbishment every 7 to 10 years in busy gyms, while strength equipment can last much longer. Budget for ongoing maintenance and gradual upgrades.",
-      ],
-    },
-    {
-      heading: "Used vs New for New Gyms",
-      paragraphs: [
-        "Many new gyms buy used strength equipment and newer cardio to balance costs and member experience.",
-      ],
-    },
-  ],
   "cost-to-ship-gym-equipment": [
     {
       heading: "LTL Freight Explained",
@@ -268,26 +209,6 @@ export const priceSpecialtyExpansions: Record<string, BlogBodySection[]> = {
       heading: "Free Shipping Offers",
       paragraphs: [
         "Free shipping is often built into the product price. Compare total delivered costs across sellers to find the best deal.",
-      ],
-    },
-  ],
-  "power-rack-price": [
-    {
-      heading: "Power Rack Price vs Value",
-      paragraphs: [
-        "A power rack is the centerpiece of a home gym, so it's worth investing in quality. A mid-range rack with 11-gauge steel, a pull-up bar and solid safeties can last a lifetime. Cheaper racks may wobble, have weaker safeties and limited attachment options. Consider how long you'll train and how heavy you'll lift before deciding how much to spend.",
-      ],
-    },
-    {
-      heading: "Used Power Rack Tips",
-      paragraphs: [
-        "Inspect welds, uprights and hole alignment, and make sure J-hooks and safeties are included. Check that the rack's upright size matches available attachments.",
-      ],
-    },
-    {
-      heading: "Extras to Budget For",
-      paragraphs: [
-        "Budget for flooring, a barbell, plates, a bench and anchors if the rack needs bolting.",
       ],
     },
   ],

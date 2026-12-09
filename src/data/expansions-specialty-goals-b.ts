@@ -10,14 +10,6 @@ export const specialtyGoalExpansionsB: Record<string, BlogBodySection[]> = {
       ],
     },
   ],
-  "used-treadmill": [
-    {
-      heading: "Final Tip",
-      paragraphs: [
-        "Ask for a short warranty or return window when buying used. Reputable sellers are often willing to stand behind the equipment for at least a few weeks.",
-      ],
-    },
-  ],
   "best-time-to-buy-fitness-equipment": [
     {
       heading: "Buying Used Year-Round",
@@ -32,15 +24,6 @@ export const specialtyGoalExpansionsB: Record<string, BlogBodySection[]> = {
       paragraphs: [
         "Ask for items to be palletized, shrink-wrapped and labeled clearly. Fragile parts like consoles should be padded or removed. Inspect everything before signing for delivery and note any damage on the receipt. Freight claims are much easier when damage is documented immediately with photos.",
         "Choose carriers with good reviews for handling heavy, fragile freight.",
-      ],
-    },
-  ],
-  "commercial-gym-equipment-prices": [
-    {
-      heading: "Financing and Leasing",
-      paragraphs: [
-        "Many gyms spread costs through equipment financing or leasing. Financing lets you own equipment over time, while leasing keeps monthly payments lower and makes upgrades easier. Compare total costs, interest rates and end-of-term options carefully before signing.",
-        "Some suppliers offer bundled financing with package deals, which can simplify budgeting for new facilities.",
       ],
     },
   ],

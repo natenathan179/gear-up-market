@@ -200,27 +200,6 @@ export const brandBusinessExpansions: Record<string, BlogBodySection[]> = {
       paragraphs: ["Choose Bowflex for classic feel and PowerBlock for durability and expansion."],
     },
   ],
-  "life-fitness-vs-precor": [
-    {
-      heading: "Used Life Fitness and Precor Equipment",
-      paragraphs: [
-        "Both brands are common in commercial gyms, which means a steady supply of used and refurbished equipment. Popular used models include Life Fitness treadmills and Integrity Series cardio, and Precor treadmills, EFX ellipticals and AMTs. Refurbished units typically receive new belts, bearings and cosmetic work, and often come with warranties. Buying used can save a significant amount compared with new.",
-        "When buying used, ask about service history, console condition and parts availability for the specific model.",
-      ],
-    },
-    {
-      heading: "Strength Equipment Compared",
-      paragraphs: [
-        "Life Fitness offers complete selectorized lines and, through its family of brands, plate-loaded Hammer Strength machines. Precor offers its own selectorized and plate-loaded strength lines. Both build solid commercial strength equipment; many gyms choose based on preferred feel, aesthetics and dealer support.",
-      ],
-    },
-    {
-      heading: "Service and Support",
-      paragraphs: [
-        "Both brands have large service networks. Local technician availability can influence which brand is easier to maintain.",
-      ],
-    },
-  ],
   "tonal-alternatives": [
     {
       heading: "Who Should Buy a Smart Strength Trainer",
